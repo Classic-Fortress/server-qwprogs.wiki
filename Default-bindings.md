@@ -1,6 +1,4 @@
-# Classic Fortress wiki
-
-## Default bindings
+# Default bindings
 
 ### Movement
 Key | Command | Description
