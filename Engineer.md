@@ -1,0 +1,16 @@
+# Engineer
+
+## Class specific bindings
+Key | Command | Description
+--- | --- | ---
+**1** | `impulse 1` | *Equip Railgun*
+**2** | `impulse 2` | *Equip Super Shotgun*
+**3** | `unused` |
+**4** | `impulse 4` | *Equip Spanner*
+**5** | `impulse 5` | *Build/destroy menu*
+**e** | `special` | *Detonate dispenser*
+**mouse2** | `+gren1` | *Throw hand grenade*
+**f** | `+gren2` | *Throw EMP grenade*
+
+## Class information
+Open action menus for your dispenser and sentry gun by hitting them with the _spanner_.
