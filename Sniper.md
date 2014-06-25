@@ -16,6 +16,9 @@ Key | Command | Description
 Alias | Description
 --- | ---
 `zoomtoggle` | *Change autozoom mode / zoom toggle*
+`zoomset2x` | *Set autozoom to 2x / zoom to 2x*
+`zoomset4x` | *Set autozoom to 4x / zoom to 4x*
+`zoomsetoff` | *Turn off autozoom / zoom out*
 
 ## Class specific settings
 Command | Description
