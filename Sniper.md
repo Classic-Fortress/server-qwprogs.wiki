@@ -12,6 +12,11 @@ Key | Command | Description
 **mouse2** | `+gren1` | *Throw hand grenade*
 **f** | `+gren2` | *Throw flare*
 
+## Class specific aliases
+Alias | Description
+--- | ---
+`zoomtoggle` | *Change autozoom mode / zoom toggle*
+
 ## Class specific settings
 Command | Description
 --- | ---
