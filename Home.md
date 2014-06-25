@@ -1,7 +1,7 @@
 # Classic Fortress wiki
 
 ## Getting started
-[Default bindings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Default-bindings)
+[Default bindings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Default-bindings)<br>
 [Useful aliases](https://github.com/Classic-Fortress/server-qwprogs/wiki/Useful-aliases)
 
 ## Classes
