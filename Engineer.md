@@ -12,5 +12,11 @@ Key | Command | Description
 **mouse2** | `+gren1` | *Throw hand grenade*
 **f** | `+gren2` | *Throw EMP grenade*
 
+## Class specific aliases
+Alias | Description
+--- | ---
+`detdispenser` | *Detonate dispenser*
+`detsentry` | *Detonate sentry gun*
+
 ## Class information
 Open action menus for your dispenser and sentry gun by hitting them with the _spanner_.
