@@ -2,6 +2,7 @@
 
 ## Getting started
 [Default bindings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Default-bindings)
+[Useful aliases](https://github.com/Classic-Fortress/server-qwprogs/wiki/Useful-aliases)
 
 ## Classes
 [Scout](https://github.com/Classic-Fortress/server-qwprogs/wiki/Scout)<br>
