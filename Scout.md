@@ -11,3 +11,11 @@ Key | Command | Description
 **e** | `special` | *Toggle scanner on/off*
 **mouse2** | `+gren1` | *Throw concussion grenade*
 **f** | `+gren2` | *Throw caltrop canisters*
+
+## Class specific aliases
+Alias | Description
+--- | ---
+`scanner` | *Toggle scanner on/off*
+`scane` | *Toggle scanning of enemies on/off*
+`scanf` | *Toggle scanning of friendlies on/off*
+`scansound` | *Toggle scanner sound on/off*
