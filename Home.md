@@ -1,0 +1,54 @@
+# Classic Fortress wiki
+
+## Default bindings
+
+### Movement
+Key | Command | Description
+--- | --- | ---
+**w** | `+forward` | *Move forward*
+**s** | `+back` | *Move backward*
+**a** | `+moveleft` | *Strafe left*
+**d** | `+moveright` | *Strafe right*
+**spacebar** | `+jump` | *Jump/swim up*
+**ctrl** | `+movedown` | *Swim down*
+
+### Communication
+Key | Command | Description
+--- | --- | ---
+**t** | `messagemode` | *Type a message to everyone*
+**y** | `messagemode2` | *Type a message to your team*
+**c** | `saveme` | *Call for medic*
+
+### Gameplay
+Key | Command | Description
+--- | --- | ---
+**,** | `changeclass` | *Change class*
+**.** | `changeteam` | *Change team*
+**x** | `discard` | *Discard unused ammo types*
+**z** | `dropitems` | *Drop flag*
+**e** | `special` | *Class special (scout, sniper, demoman and engineer)*
+
+### Combat
+Key | Command | Description
+--- | --- | ---
+**mouse1** | `+attack` | *Fire equipped weapon*
+**mouse2** | `+gren1` | *Throw primary grenade*
+**f** | `+gren2` | *Throw secondary grenade*
+**mwheelup** | `weapprev` | *Equip previous weapon*
+**mwheeldown** | `weapnext` | *Equip next weapon*
+**q** | `weaplast` | *Equip last weapon*
+**shift** | `grenswitch` | *Switch between primary/secondary grenade*
+**r** | `reload` | *Reload equipped weapon (if possible)*
+**1** | `impulse 1` | *Weapon slot 1 / primary weapon*
+**2** | `impulse 2` | *Weapon slot 2 / secondary weapon*
+**3** | `impulse 3` | *Weapon slot 3*
+**4** | `impulse 4` | *Weapon slot 4 / melee weapon*
+**5** | `impulse 5` | *Class menu (scout, demoman, spy and engineer)*
+
+### Miscellaneous
+Key | Command | Description
+--- | --- | ---
+**f5** | `screenshot` | *Take a screenshot*
+**tab** | `+showteamscores` | *Show team scores*
+**escape** | `togglemenu` | *Toggle game menu*
+**`** | `toggleconsole` | *Toggle console*
