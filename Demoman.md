@@ -11,3 +11,12 @@ Key | Command | Description
 **e** | `special` | *Detonate pipebombs*
 **mouse2** | `+gren1` | *Throw hand grenade*
 **f** | `+gren2` | *Throw mirv grenade*
+
+## Class specific aliases
+Alias | Description
+--- | ---
+`detpipe` | *Detonate pipebombs*
+`+det5` | *Place detpack with 5 second timer*
+`+det20` | *Place detpack with 20 second timer*
+`+det50` | *Place detpack with 50 second timer*
+`+det255` | *Place detpack with 255 second timer*
