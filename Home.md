@@ -3,7 +3,7 @@
 ## Getting started
 [Default bindings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Default-bindings)
 
-## Learn to play the different classes
+## Classes
 [Scout](https://github.com/Classic-Fortress/server-qwprogs/wiki/Scout)<br>
 [Sniper](https://github.com/Classic-Fortress/server-qwprogs/wiki/Sniper)<br>
 [Soldier](https://github.com/Classic-Fortress/server-qwprogs/wiki/Soldier)<br>
