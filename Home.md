@@ -26,7 +26,7 @@ Key | Command | Description
 **.** | `changeteam` | *Change team*
 **x** | `discard` | *Discard unused ammo types*
 **z** | `dropitems` | *Drop flag*
-**e** | `special` | *Class special (scout, sniper, demoman and engineer)*
+**e** | `special` | *Class special (scout, [sniper](https://github.com/Classic-Fortress/server-qwprogs/wiki/Sniper), demoman and engineer)*
 
 ### Combat
 Key | Command | Description
