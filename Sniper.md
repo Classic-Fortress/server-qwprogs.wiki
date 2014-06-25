@@ -14,7 +14,7 @@ Key | Command | Description
 
 ## Class specific settings
 Command | Description
---- | --- | ---
+--- | ---
 `setinfo zk <0/1>` | *Toggles the use of `special` as a zoom toggle instead of changing autozoom mode*
 `setinfo zi <0/1>` | *Instant zooming instead of smooth zooming with 20 fov increments*
 `setinfo zr <0/1>` | *Reverses the zoom order to default => 2x => 4x*
