@@ -1,0 +1,15 @@
+# Welcome to the Classic Fortress wiki
+
+## Getting started
+[Default bindings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Default-bindings)
+
+## Learn to play the different classes
+[Scout](https://github.com/Classic-Fortress/server-qwprogs/wiki/Scout)<br>
+[Sniper](https://github.com/Classic-Fortress/server-qwprogs/wiki/Sniper)<br>
+[Soldier](https://github.com/Classic-Fortress/server-qwprogs/wiki/Soldier)<br>
+[Demoman](https://github.com/Classic-Fortress/server-qwprogs/wiki/Demoman)<br>
+[Medic](https://github.com/Classic-Fortress/server-qwprogs/wiki/Medic)<br>
+[HWGuy](https://github.com/Classic-Fortress/server-qwprogs/wiki/HWGuy)<br>
+[Pyro](https://github.com/Classic-Fortress/server-qwprogs/wiki/Pyro)<br>
+[Spy](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spy)<br>
+[Engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer)<br>
