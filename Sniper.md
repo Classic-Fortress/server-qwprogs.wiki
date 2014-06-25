@@ -1,0 +1,22 @@
+# Sniper
+
+## Class specific bindings
+Key | Command | Description
+--- | --- | ---
+**1** | `impulse 1` | *Equip Sniper Rifle*
+**2** | `impulse 2` | *Equip Sniper Rifle on full auto*
+**3** | `impulse 3` | *Equip Nailgun*
+**4** | `impulse 4` | *Equip Axe*
+**5** | `unused` |
+**e** | `special` | *Set autozoom mode / zoom toggle*
+**mouse2** | `+gren1` | *Throw hand grenade*
+**f** | `+gren2` | *Throw flare*
+
+## Class specific settings
+Command | Description
+--- | --- | ---
+`setinfo zk <0/1>` | *Toggles the use of `special` as a zoom toggle instead of changing autozoom mode*
+`setinfo zi <0/1>` | *Instant zooming instead of smooth zooming with 20 fov increments*
+`setinfo zr <0/1>` | *Reverses the zoom order to default => 2x => 4x*
+`setinfo z2x <fov>` | *Sets the fov used for the 2x zoom mode (defaults to 40)*
+`setinfo z4x <fov>` | *Sets the fov used for the 4x zoom mode (defaults to 20)*
