@@ -1,4 +1,4 @@
-# Welcome to the Classic Fortress wiki
+# Classic Fortress wiki
 
 ## Getting started
 [Default bindings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Default-bindings)
