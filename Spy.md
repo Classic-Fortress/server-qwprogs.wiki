@@ -11,3 +11,9 @@ Key | Command | Description
 **e** | `special` | *Silently feign death*
 **mouse2** | `+gren1` | *Throw hand grenade*
 **f** | `+gren2` | *Throw gas grenade*
+
+## Class specific aliases
+Alias | Description
+--- | ---
+`feign` | *Feign death*
+`sfeign` | *Silently feign death*
