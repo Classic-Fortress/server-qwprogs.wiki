@@ -1,3 +1,5 @@
+![Pyro](http://classicfortress.net/images/pyro.png "Pyro")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
