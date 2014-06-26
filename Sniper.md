@@ -1,5 +1,3 @@
-# Sniper
-
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
