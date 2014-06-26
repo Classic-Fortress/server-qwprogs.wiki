@@ -6,3 +6,4 @@ Alias | Description
 `primetwo` | *Prime the secondary grenade*
 `throwgren` | *Throw whatever grenade is currently primed*
 `dropammo` | *Brings up the dropammo menu*
+`flaginfo` | *Shows both teams' flag location*
