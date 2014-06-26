@@ -1,3 +1,5 @@
+![Demoman](http://classicfortress.net/images/demoman.png "Demoman")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
