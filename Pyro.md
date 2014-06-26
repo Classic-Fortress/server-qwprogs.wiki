@@ -1,5 +1,3 @@
-# Pyro
-
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
