@@ -1,5 +1,3 @@
-# Useful settings
-
 While Classic Fortress' default settings strive to give you the Team Fortress experience as it was meant to be like, you might want to tweak them to fit your taste.
 
 Setting | Description
