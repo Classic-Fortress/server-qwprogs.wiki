@@ -1,3 +1,5 @@
+![Spy](http://classicfortress.net/images/spy.png "Spy")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
