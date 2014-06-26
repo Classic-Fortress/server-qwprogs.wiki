@@ -1,5 +1,3 @@
-# Useful aliases
-
 The default config in Classic Fortress should fit most people. However, if you need to customize your Classic Fortress to fit your game style, feel free to use the following aliases.
 
 Alias | Description
