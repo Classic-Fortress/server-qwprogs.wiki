@@ -1,5 +1,3 @@
-# HWGuy
-
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
