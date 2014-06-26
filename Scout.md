@@ -1,3 +1,5 @@
+![Scout](http://classicfortress.net/images/scout.png "Scout")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
