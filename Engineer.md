@@ -3,7 +3,7 @@
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip Railgun*
+**1** | `impulse 1` | *Equip [Railgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Railgun)*
 **2** | `impulse 2` | *Equip Super Shotgun*
 **3** | `unused` |
 **4** | `impulse 4` | *Equip Spanner*
