@@ -1,3 +1,5 @@
+![HWGuy](http://classicfortress.net/images/hwguy.png "HWGuy")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
