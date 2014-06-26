@@ -1,5 +1,3 @@
-# Classic Fortress wiki
-
 ## Getting started
 [What's new?](https://github.com/Classic-Fortress/server-qwprogs/wiki/What's-new%3F)<br>
 [Default bindings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Default-bindings)<br>
