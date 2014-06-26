@@ -1,3 +1,5 @@
+![Engineer](http://classicfortress.net/images/engineer.png "Engineer")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
