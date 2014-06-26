@@ -1,0 +1,3 @@
+![Super Shotgun](http://classicfortress.net/images/super-shotgun.png "Super Shotgun")
+
+The super shotgun is the secondary weapon of the [soldier](https://github.com/Classic-Fortress/server-qwprogs/wiki/Soldier), [medic](https://github.com/Classic-Fortress/server-qwprogs/wiki/Medic), [heavy weapons guy](https://github.com/Classic-Fortress/server-qwprogs/wiki/HWGuy), [spy](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spy) and [engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer).
