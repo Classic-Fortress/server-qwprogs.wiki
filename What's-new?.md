@@ -1,5 +1,3 @@
-# What's new?
-
 So what has changed in Classic Fortress since Team Fortress 2.9?
 
 ## Weapon slots
