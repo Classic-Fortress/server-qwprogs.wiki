@@ -24,7 +24,7 @@ Key | Command | Description
 **.** | `changeteam` | *Change team*
 **x** | `discard` | *Discard unused ammo types*
 **z** | `dropitems` | *Drop flag*
-**e** | `special` | *Class special (scout, [sniper](https://github.com/Classic-Fortress/server-qwprogs/wiki/Sniper), demoman and engineer)*
+**e** | `special` | *Class special ([scout](https://github.com/Classic-Fortress/server-qwprogs/wiki/Sniper), [sniper](https://github.com/Classic-Fortress/server-qwprogs/wiki/Scout), [demoman](https://github.com/Classic-Fortress/server-qwprogs/wiki/Demoman) and [engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer))*
 
 ### Combat
 Key | Command | Description
@@ -41,7 +41,7 @@ Key | Command | Description
 **2** | `impulse 2` | *Weapon slot 2 / secondary weapon*
 **3** | `impulse 3` | *Weapon slot 3*
 **4** | `impulse 4` | *Weapon slot 4 / melee weapon*
-**5** | `impulse 5` | *Class menu (scout, demoman, spy and engineer)*
+**5** | `impulse 5` | *Class menu ([scout](https://github.com/Classic-Fortress/server-qwprogs/wiki/Scout), [demoman](https://github.com/Classic-Fortress/server-qwprogs/wiki/Demoman), [spy](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spy) and [engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer))*
 
 ### Miscellaneous
 Key | Command | Description
