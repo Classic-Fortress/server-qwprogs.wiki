@@ -7,3 +7,7 @@ Setting | Description
 `cl_rollangle 0` | *Turn off the leaning effect while strafing*
 `v_gunkick 0` | *Turn off the gun recoil effect*
 `cf_fov <fov>` | *Change field of view*
+
+## Note!
+
+When changing settings manually, be sure to type `seta` before the setting, otherwise it will not be saved to your configuration file. E.g. `seta cl_rollangle 0`
