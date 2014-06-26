@@ -1,5 +1,3 @@
-# Scout
-
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
