@@ -1,3 +1,5 @@
+![Medic](http://classicfortress.net/images/medic.png "Medic")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
