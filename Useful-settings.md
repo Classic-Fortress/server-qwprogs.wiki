@@ -10,4 +10,4 @@ Setting | Description
 
 ## Note!
 
-When changing settings manually, be sure to type `seta` before the setting, otherwise it will not be saved to your configuration file. E.g. `seta cl_rollangle 0`
+When changing settings manually, be sure to type `seta` before the setting, otherwise it will not be saved to your configuration file. Example: `seta cl_rollangle 0`
