@@ -1,3 +1,5 @@
+![Sniper](http://classicfortress.net/images/sniper.png "Sniper")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
