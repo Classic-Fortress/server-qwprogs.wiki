@@ -1,3 +1,5 @@
+![Soldier](http://classicfortress.net/images/soldier.png "Soldier")
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
