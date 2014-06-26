@@ -1,5 +1,3 @@
-# Default bindings
-
 These bindings are part of the default config in Classic Fortress, found [here](https://raw.githubusercontent.com/Classic-Fortress/client-scripts/master/default.cfg).
 
 ### Movement
