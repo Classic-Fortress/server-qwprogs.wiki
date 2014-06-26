@@ -4,9 +4,9 @@
 Key | Command | Description
 --- | --- | ---
 **1** | `impulse 1` | *Equip [Railgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Railgun)*
-**2** | `impulse 2` | *Equip Super Shotgun*
+**2** | `impulse 2` | *Equip [Super Shotgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Super-Shotgun)*
 **3** | `unused` |
-**4** | `impulse 4` | *Equip Spanner*
+**4** | `impulse 4` | *Equip [Spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner)*
 **5** | `impulse 5` | *Build/destroy menu*
 **e** | `special` | *Detonate dispenser*
 **mouse2** | `+gren1` | *Throw hand grenade*
