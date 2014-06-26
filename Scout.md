@@ -5,7 +5,7 @@ Key | Command | Description
 **2** | `impulse 2` | *Equip Shotgun*
 **3** | `unused` |
 **4** | `impulse 4` | *Equip Axe*
-**5** | `impulse 5` | *Scanner menu*
+**5** | `impulse 5` | *Scanner settings menu*
 **e** | `special` | *Toggle scanner on/off*
 **mouse2** | `+gren1` | *Throw concussion grenade*
 **f** | `+gren2` | *Throw caltrop canisters*
