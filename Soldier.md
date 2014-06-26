@@ -1,5 +1,3 @@
-# Soldier
-
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
