@@ -1,5 +1,3 @@
-# Engineer
-
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
