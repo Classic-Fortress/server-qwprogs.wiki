@@ -15,6 +15,7 @@ Key | Command | Description
 ## Class specific aliases
 Alias | Description
 --- | ---
+`build` | *Show build/destroy menu*
 `detdispenser` | *Detonate dispenser*
 `detsentry` | *Detonate sentry gun*
 
