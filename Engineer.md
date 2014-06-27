@@ -27,4 +27,4 @@ Alias | Description
 `detsentry` | *Detonate sentry gun*
 
 ## Class information
-Open action menus for your dispenser and sentry gun by hitting them with the _spanner_.
+Open action menus for your dispenser and sentry gun by hitting them with the [spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner).
