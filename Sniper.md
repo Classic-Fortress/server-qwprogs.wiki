@@ -1,5 +1,14 @@
 ![Sniper](http://classicfortress.net/images/sniper.png "Sniper")
 
+The sniper can one shot kill any class from a large distance using his sniper rifle with zoom, and makes a great supportive player to aid both the offense and defense of his team.
+
+Property | Rating
+--- | ---
+**Role** | Supportive
+**Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)
+**Armor** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Speed** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
