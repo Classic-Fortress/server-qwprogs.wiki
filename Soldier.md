@@ -1,5 +1,14 @@
 ![Soldier](http://classicfortress.net/images/soldier.png "Soldier")
 
+The soldier makes a great all-round offensive player with powerful weapons and great armor.
+
+Property | Rating
+--- | ---
+**Role** | Offensive
+**Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)
+**Armor** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)
+**Speed** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
