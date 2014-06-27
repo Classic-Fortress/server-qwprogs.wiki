@@ -1,5 +1,14 @@
 ![Demoman](http://classicfortress.net/images/demoman.png "Demoman")
 
+The demoman is a defensive player with the ability to place explosives around the map which properly timed can kill any player in a second.
+
+Property | Rating
+--- | ---
+**Role** | Defensive
+**Armor** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Speed** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
