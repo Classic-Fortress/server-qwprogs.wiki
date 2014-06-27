@@ -1,4 +1,4 @@
-![Demoman](http://classicfortress.net/images/demoman.png "Demoman")
+![Demolitions Man](http://classicfortress.net/images/demoman.png "Demolitions Man")
 
 The demoman is a defensive player with the ability to place explosives around the map which properly timed can kill any player in a second.
 
