@@ -1,6 +1,6 @@
 ![HWGuy](http://classicfortress.net/images/hwguy.png "HWGuy")
 
-The heavy weapons guy is both an offensive and defensive player that can do a massive amount of damage and kill just about any class in the matter of tenths of seconds. He might be slow, he might have to stand still when firing his assault cannon, and his assault cannon may take a second before actually starting to fire. But once it does, nothing in its path will survive.
+The heavy weapons guy is a defensive player that can do a massive amount of damage and kill just about any class in the matter of tenths of seconds. He might be slow, he might have to stand still when firing his assault cannon, and his assault cannon may take a second before actually starting to fire. But once it does, nothing in its path will survive.
 
 Property | Rating
 --- | ---
