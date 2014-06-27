@@ -1,5 +1,14 @@
 ![Medic](http://classicfortress.net/images/medic.png "Medic")
 
+The medic supports his team by healing them with his medikit. He can also poison the enemies with that same weapon. When he is not poisoning or healing people, he tears them to shreds using his super nailgun.
+
+Property | Rating
+--- | ---
+**Role** | Supportive
+**Armor** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Speed** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
