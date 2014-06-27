@@ -1,5 +1,14 @@
 ![Pyro](http://classicfortress.net/images/pyro.png "Pyro")
 
+The pyro is an offensive player that uses pyrotechnics to light his enemies on fire. With a flamethrower, incendiary cannon and napalm grenade, the pyro is sure to leave noone unburnt.
+
+Property | Rating
+--- | ---
+**Role** | Offensive
+**Armor** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)
+**Speed** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
