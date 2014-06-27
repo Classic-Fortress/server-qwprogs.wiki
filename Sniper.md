@@ -4,7 +4,7 @@ The sniper can one shot kill any class from a large distance using his sniper ri
 
 Property | Rating
 --- | ---
-**Role** | Supportive
+**Role** | Support
 **Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)
 **Armor** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
 **Speed** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
