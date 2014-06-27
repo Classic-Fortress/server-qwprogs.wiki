@@ -1,5 +1,7 @@
 ![Engineer](http://classicfortress.net/images/engineer.png "Engineer")
 
+The engineer is a defensive player. By himself, he is an easy prey with low armor and low damage. But with a fully upgraded sentry gun, the engineer is a defensive force to be reckoned with.
+
 Property | Rating
 --- | ---
 **Role** | Defensive
