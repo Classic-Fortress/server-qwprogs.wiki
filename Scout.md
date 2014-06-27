@@ -1,5 +1,14 @@
 ![Scout](http://classicfortress.net/images/scout.png "Scout")
 
+The scout is by far the fastest class. Aided by caltrop canisters and concussion grenades that slows the enemy down significantly, the scout makes the perfect flag carrier.
+
+Property | Rating
+--- | ---
+**Role** | Offensive
+**Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Armor** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Speed** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)
+
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
