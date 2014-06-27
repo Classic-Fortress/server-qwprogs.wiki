@@ -10,7 +10,7 @@
 [Soldier](https://github.com/Classic-Fortress/server-qwprogs/wiki/Soldier)<br>
 [Demoman](https://github.com/Classic-Fortress/server-qwprogs/wiki/Demoman)<br>
 [Medic](https://github.com/Classic-Fortress/server-qwprogs/wiki/Medic)<br>
-[HWGuy](https://github.com/Classic-Fortress/server-qwprogs/wiki/HWGuy)<br>
+[Heavy Weapons Guy](https://github.com/Classic-Fortress/server-qwprogs/wiki/Heavy-Weapons-Guy)<br>
 [Pyro](https://github.com/Classic-Fortress/server-qwprogs/wiki/Pyro)<br>
 [Spy](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spy)<br>
 [Engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer)<br>
