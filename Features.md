@@ -14,4 +14,4 @@ Classic Fortress brings a total menu code rewrite which makes the menus a lot mo
 
 The status bar has also been rewritten from scratch and includes more information than before. The rewrite amends the annoying blinking that would take place everytime you would open a menu or get a centerprinted message. It will also update instantly instead of according to a fixed timed update.
 
-More to come...
+[See full changelog](Changelog)
