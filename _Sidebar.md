@@ -1,10 +1,10 @@
 **[Go to front page](Home)**
 
 **Classes**<br>
-[Demoman](Demolitions-Man)<br>
+[Combat Medic](Combat-Medic)<br>
+[Demolitions Man](Demolitions-Man)<br>
 [Engineer](Engineer)<br>
-[HWGuy](Heavy-Weapons-Guy)<br>
-[Medic](Combat-Medic)<br>
+[Heavy Weapons Guy](Heavy-Weapons-Guy)<br>
 [Pyro](Pyro)<br>
 [Scout](Scout)<br>
 [Sniper](Sniper)<br>
