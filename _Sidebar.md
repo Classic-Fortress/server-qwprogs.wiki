@@ -23,5 +23,5 @@
 [Default bindings](Default-bindings)<br>
 [Useful aliases](Useful-aliases)<br>
 [Useful settings](Useful-settings)<br>
-[Features](Features)
+[Features](Features)<br>
 [Changelog](Changelog)
