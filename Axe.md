@@ -3,6 +3,6 @@ The axe is the melee weapon of choice for all classes except the [Medic](Combat-
 Property | Rating
 --- | ---
 **Ingame image** | ![Axe](http://classicfortress.net/images/axe.png "Axe")
-**Type** | Instant hit
+**Type** | Melee
 **Range** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
 **Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
