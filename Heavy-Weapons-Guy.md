@@ -18,5 +18,5 @@ Key | Command | Description
 **4** | `impulse 4` | *Equip the [axe](Axe)*
 **5** | `unused` |
 **e** | `unused` |
-**mouse2** | `+gren1` | *Throw hand grenade*
-**f** | `+gren2` | *Throw mirv grenade*
+**mouse2** | `+gren1` | *Throw a [hand grenade](Hand-Grenade)*
+**f** | `+gren2` | *Throw a [mirv grenade](Mirv-Grenade)*
