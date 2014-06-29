@@ -1,5 +1,3 @@
-So what has changed in Classic Fortress since Team Fortress 2.9?
-
 ## Weapon slots
 
 We have added weapon slots to Classic Fortress. What this means is that no matter which class you are playing, the primary weapon (i.e. the best weapon) will always be on `1`, the secondary weapon will always be on `2`, the third weapon (if the class has one) on `3` and the melee weapon on `4`.
