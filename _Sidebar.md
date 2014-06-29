@@ -1,4 +1,6 @@
-#### Classes
+**[Go to front page](Home)**
+
+**Classes**<br>
 [Demoman](Demolitions-Man)<br>
 [Engineer](Engineer)<br>
 [HWGuy](Heavy-Weapons-Guy)<br>
@@ -7,11 +9,12 @@
 [Scout](Scout)<br>
 [Sniper](Sniper)<br>
 [Soldier](Soldier)<br>
-[Spy](Spy)<br>
-#### Weapons
+[Spy](Spy)
+
+**Weapons**<br>
 [Axe](Axe)<br>
-[Shotgun](Shotgun)<br>
 [Nailgun](Nailgun)<br>
 [Railgun](Railgun)<br>
-[Super Shotgun](Super-Shotgun)<br>
+[Shotgun](Shotgun)<br>
 [Spanner](Spanner)<br>
+[Super Shotgun](Super-Shotgun)<br>
