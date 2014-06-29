@@ -1,6 +1,6 @@
 ![Scout](http://classicfortress.net/images/scout.png "Scout")
 
-The scout is by far the fastest class. Aided by caltrop canisters and concussion grenades that slows the enemy down significantly, the scout makes the perfect flag carrier.
+The scout is by far the fastest class. Aided by [caltrop canisters](Caltrop-Canisters) and [concussion grenades](Concussion-Grenade) that slows the enemy down significantly, the scout makes the perfect flag carrier.
 
 Property | Rating
 --- | ---
@@ -18,8 +18,8 @@ Key | Command | Description
 **4** | `impulse 4` | *Equip the [axe](Axe)*
 **5** | `impulse 5` | *Scanner settings menu*
 **e** | `special` | *Toggle scanner on/off*
-**mouse2** | `+gren1` | *Throw concussion grenade*
-**f** | `+gren2` | *Throw caltrop canisters*
+**mouse2** | `+gren1` | *Throw a [concussion grenade](Concussion-Grenade)*
+**f** | `+gren2` | *Throw [caltrop canisters](Caltrop-Canisters)*
 
 ## Class specific aliases
 Alias | Description
