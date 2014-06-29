@@ -1,4 +1,4 @@
-The nailgun is the primary weapon of the [Scout](Scout) and the third weapon of the [Sniper](Sniper) and [Spy](Spy). It is one of the weakest weapons of Classic Fortress, but holds a greater range than the [Shotgun](Shotgun). The nailgun does not lose damage over long ranges.
+The nailgun is the primary weapon of the [Scout](Scout) and the third weapon of the [Sniper](Sniper) and [Spy](Spy). It is one of the weakest weapons of Classic Fortress, but holds a greater range than the [shotgun](Shotgun). The nailgun does not lose damage over long ranges.
 
 Property | Rating
 --- | ---
