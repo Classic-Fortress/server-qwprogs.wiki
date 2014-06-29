@@ -14,7 +14,9 @@
 **Weapons**<br>
 [Assault Cannon](Assault-Cannon)<br>
 [Axe](Axe)<br>
+[Flamethrower](Flamethrower)<br>
 [Grenade Launcher](Grenade-Launcher)<br>
+[Incendiary Cannon](Incendiary Cannon)<br>
 [Medikit](Medikit)<br>
 [Nailgun](Nailgun)<br>
 [Pipebomb Launcher](Pipebomb-Launcher)<br>
