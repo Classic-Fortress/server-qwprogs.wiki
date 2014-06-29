@@ -52,7 +52,3 @@ Key | Command | Description
 **5** | `impulse 5` | *Class menu ([scout](https://github.com/Classic-Fortress/server-qwprogs/wiki/Scout), [demoman](https://github.com/Classic-Fortress/server-qwprogs/wiki/Demolitions-Man), [spy](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spy) and [engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer))*
 
 [View all default bindings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Default-bindings)<br>
-
-## Further reading
-[Useful aliases](https://github.com/Classic-Fortress/server-qwprogs/wiki/Useful-aliases)<br>
-[Useful settings](https://github.com/Classic-Fortress/server-qwprogs/wiki/Useful-settings)
