@@ -3,6 +3,6 @@ The medikit is the melee weapon of the [medic](Medic). It does very little direc
 Property | Rating
 --- | ---
 **Ingame image** | ![Medikit](http://classicfortress.net/images/medikit.png "Medikit")
-**Type** | Melee
+**Type** | Melee + damage over time
 **Range** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
 **Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
