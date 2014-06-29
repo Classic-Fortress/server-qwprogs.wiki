@@ -1,6 +1,6 @@
 ![Engineer](http://classicfortress.net/images/engineer.png "Engineer")
 
-The engineer is a defensive player. By himself, he is an easy prey with low armor and low damage. But with a fully upgraded sentry gun, the engineer is a defensive force to be reckoned with.
+The Engineer is a defensive player. By himself, he is an easy prey with low armor and low damage. But with a fully upgraded sentry gun, the Engineer is a defensive force to be reckoned with.
 
 Property | Rating
 --- | ---
@@ -12,14 +12,14 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip [Railgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Railgun)*
-**2** | `impulse 2` | *Equip [Super Shotgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Super-Shotgun)*
+**1** | `impulse 1` | *Equip the [Railgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Railgun)*
+**2** | `impulse 2` | *Equip the [Super Shotgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Super-Shotgun)*
 **3** | `unused` |
-**4** | `impulse 4` | *Equip [Spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner)*
+**4** | `impulse 4` | *Equip the [Spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner)*
 **5** | `impulse 5` | *Build/destroy menu*
 **e** | `special` | *Detonate dispenser*
-**mouse2** | `+gren1` | *Throw a [hand grenade](Hand-Grenade)*
-**f** | `+gren2` | *Throw an [EMP grenade](EMP-Grenade)*
+**mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
+**f** | `+gren2` | *Throw an [EMP Grenade](EMP-Grenade)*
 
 ## Class specific aliases
 Alias | Description
@@ -29,4 +29,4 @@ Alias | Description
 `detsentry` | *Detonate sentry gun*
 
 ## Class information
-Open action menus for your dispenser and sentry gun by hitting them with the [spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner).
+Open action menus for your dispenser and sentry gun by hitting them with the [Spanner](Spanner).
