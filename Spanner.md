@@ -1,4 +1,4 @@
-The spanner is the melee weapon of the [engineer](Engineer). Against enemies, it is equivalent of an [axe](Axe), but it is also used to trigger the maintenance menus for the dispenser and sentry gun.
+The spanner is the melee weapon of the [engineer](Engineer). Against enemies it is equivalent of an [axe](Axe). However, if used on friendly players it repairs 5 armor per hit. The spanner is also used to trigger the maintenance menus for the dispenser and sentry gun.
 
 Property | Rating
 --- | ---
