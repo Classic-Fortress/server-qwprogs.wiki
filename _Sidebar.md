@@ -18,3 +18,10 @@
 [Shotgun](Shotgun)<br>
 [Spanner](Spanner)<br>
 [Super Shotgun](Super-Shotgun)<br>
+
+**Reference**<br>
+[Default bindings](Default-bindings)<br>
+[Useful aliases](Useful-aliases)<br>
+[Useful settings](Useful-settings)<br>
+[Features](Features)
+[Changelog](Changelog)
