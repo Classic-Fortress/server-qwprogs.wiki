@@ -1,3 +1,8 @@
-![Spanner](http://classicfortress.net/images/spanner.png "Spanner")
+The spanner is the melee weapon of the [Engineer](Engineer). Against enemies, it is equivalent of an [axe](Axe), but it is also used to trigger the maintenance menus for the dispenser and sentry gun.
 
-The spanner is the [engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer)'s melee weapon. It is also used to repair ammo of teammates and to trigger the dispenser and sentry gun maintenance menus.
+Property | Rating
+--- | ---
+**Ingame image** | ![Spanner](http://classicfortress.net/images/spanner.png "Spanner")
+**Type** | Melee
+**Range** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
+**Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
