@@ -18,8 +18,8 @@ Key | Command | Description
 **4** | `impulse 4` | *Equip [Spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner)*
 **5** | `impulse 5` | *Build/destroy menu*
 **e** | `special` | *Detonate dispenser*
-**mouse2** | `+gren1` | *Throw hand grenade*
-**f** | `+gren2` | *Throw EMP grenade*
+**mouse2** | `+gren1` | *Throw a [hand grenade](Hand-Grenade)*
+**f** | `+gren2` | *Throw an [EMP grenade](EMP-Grenade)*
 
 ## Class specific aliases
 Alias | Description
