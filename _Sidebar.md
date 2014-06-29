@@ -12,8 +12,11 @@
 [Spy](Spy)
 
 **Weapons**<br>
+[Assault Cannon](Assault-Cannon)<br>
 [Axe](Axe)<br>
+[Grenade Launcher](Grenade-Launcher)<br>
 [Nailgun](Nailgun)<br>
+[Pipebomb Launcher](Pipebomb-Launcher)<br>
 [Railgun](Railgun)<br>
 [Shotgun](Shotgun)<br>
 [Spanner](Spanner)<br>
