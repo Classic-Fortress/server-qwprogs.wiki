@@ -1,6 +1,6 @@
 ![Demolitions Man](http://classicfortress.net/images/demoman.png "Demolitions Man")
 
-The demolitions man is a defensive player with the ability to place explosives around the map which properly timed can kill any player in a second.
+The Demolitions Man is a defensive player with the ability to place various explosives around the map which properly timed can kill any player in a second.
 
 Property | Rating
 --- | ---
@@ -12,14 +12,14 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip the [grenade launcher](Grenade-Launcher)*
-**2** | `impulse 2` | *Equip the [pipebomb launcher](Pipebomb-Launcher)*
-**3** | `impulse 3` | *Equip the [shotgun](Shotgun)*
-**4** | `impulse 4` | *Equip the [axe](Axe)*
+**1** | `impulse 1` | *Equip the [Grenade Launcher](Grenade-Launcher)*
+**2** | `impulse 2` | *Equip the [Pipebomb Launcher](Pipebomb-Launcher)*
+**3** | `impulse 3` | *Equip the [Shotgun](Shotgun)*
+**4** | `impulse 4` | *Equip the [Axe](Axe)*
 **5** | `impulse 5` | *Detpack menu*
 **e** | `special` | *Detonate pipebombs*
-**mouse2** | `+gren1` | *Throw a [hand grenade](Hand-Grenade)*
-**f** | `+gren2` | *Throw a [mirv grenade](Mirv-Grenade)*
+**mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
+**f** | `+gren2` | *Throw a [Mirv Grenade](Mirv-Grenade)*
 
 ## Class specific aliases
 Alias | Description
