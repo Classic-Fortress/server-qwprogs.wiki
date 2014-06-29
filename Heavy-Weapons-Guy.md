@@ -12,10 +12,10 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip Assault Cannon*
-**2** | `impulse 2` | *Equip Super Shotgun*
-**3** | `impulse 3` | *Equip Shotgun*
-**4** | `impulse 4` | *Equip Axe*
+**1** | `impulse 1` | *Equip the [assault cannon](Assault-Cannon)*
+**2** | `impulse 2` | *Equip the [super shotgun](Super-Shotgun)*
+**3** | `impulse 3` | *Equip the [shotgun](Shotgun)*
+**4** | `impulse 4` | *Equip the [axe](Axe)*
 **5** | `unused` |
 **e** | `unused` |
 **mouse2** | `+gren1` | *Throw hand grenade*
