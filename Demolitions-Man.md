@@ -12,10 +12,10 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip Grenade Launcher*
-**2** | `impulse 2` | *Equip Pipebomb Launcher*
-**3** | `impulse 3` | *Equip Shotgun*
-**4** | `impulse 4` | *Equip Axe*
+**1** | `impulse 1` | *Equip the [grenade launcher](Grenade-Launcher)*
+**2** | `impulse 2` | *Equip the [pipebomb launcher](Pipebomb-Launcher)*
+**3** | `impulse 3` | *Equip the [shotgun](Shotgun)*
+**4** | `impulse 4` | *Equip the [axe](Axe)*
 **5** | `impulse 5` | *Detpack menu*
 **e** | `special` | *Detonate pipebombs*
 **mouse2** | `+gren1` | *Throw hand grenade*
