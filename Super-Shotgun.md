@@ -1,4 +1,4 @@
-The super shotgun is the secondary weapon of the [Soldier](Soldier), [Medic](Medic), [HWGuy](Heavy-Weapons-Guy), [Spy](Spy) and [Engineer](Engineer). It is a powerful weapon at close range, but quickly loses damage over range. Due to its high damage and instant hit properties, it is a great weapon for finishing off enemies.
+The super shotgun is the secondary weapon of the [soldier](Soldier), [medic](Medic), [heavy weapons guy](Heavy-Weapons-Guy), [spy](Spy) and [engineer](Engineer). It is a powerful weapon at close range, but quickly loses damage over range. Due to its high damage and instant hit properties, it is a great weapon for finishing off enemies.
 
 Property | Rating
 --- | ---
