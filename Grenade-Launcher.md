@@ -1,4 +1,4 @@
-The grenade launcher is the primary weapon of the [Demoman](Demolitions-Man). It is a powerful weapon that fires grenades that explode on impact or after 2.5 seconds if the grenade fails to hit a player. Due to the grenades bouncing around it can be difficult to maintain a high accuracy with the grenade launcher, but it serves as a great defensive weapon due to its unpredictability.
+The grenade launcher is the primary weapon of the [demolitions man](Demolitions-Man). It is a powerful weapon that fires grenades that explode on impact or after 2.5 seconds if the grenade fails to hit a player. Due to the grenades bouncing around it can be difficult to maintain a high accuracy with the grenade launcher, but it serves as a great defensive weapon due to its unpredictability.
 
 Property | Rating
 --- | ---
