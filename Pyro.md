@@ -1,6 +1,6 @@
-![Pyromaniac](http://classicfortress.net/images/pyro.png "Pyromaniac")
+![Pyro](http://classicfortress.net/images/pyro.png "Pyro")
 
-The pyromaniac is an offensive player that uses pyrotechnics to light his enemies on fire. With a flamethrower, incendiary cannon and napalm grenade, the pyromaniac is sure to leave noone unburnt.
+The pyro is an offensive player that uses pyrotechnics to light his enemies on fire. With a flamethrower, incendiary cannon and napalm grenade, the pyromaniac is sure to leave noone unburnt.
 
 Property | Rating
 --- | ---
