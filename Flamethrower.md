@@ -1,4 +1,4 @@
-The flamethrower is the primary weapon of the [pyro](Pyro). It lights the enemies on fire for four seconds and if you keep your enemies burning (four charges of fire possible) they will die quickly. The flamethrower has a pretty short range and does not work underwater. Burning enemies can jump into water to stop burning.
+The Flamethrower is the primary weapon of the [Pyro](Pyro). It lights the enemies on fire for four seconds, and if you keep your enemies burning (with four charges of fire) they will die quickly. The Flamethrower has a pretty short range and does not work underwater. Burning enemies can jump into water to stop burning.
 
 Property | Rating
 --- | ---
