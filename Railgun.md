@@ -1,4 +1,4 @@
-The railgun is the primary weapon of the [engineer](Engineer). It does the same amount of damage as the [shotgun](Shotgun), but with a longer range. However, since it is not instant hit, it can be difficult to maintain a high accuracy over larger distances. The railgun does not lose damage over long ranges.
+The Railgun is the primary weapon of the [Engineer](Engineer). It does the same amount of damage as the [Shotgun](Shotgun), but with a longer range. However, since it is not instant hit it can be difficult to maintain a high accuracy over larger distances. The Railgun does not lose damage over long ranges.
 
 Property | Rating
 --- | ---
