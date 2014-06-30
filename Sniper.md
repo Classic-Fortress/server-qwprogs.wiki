@@ -13,7 +13,7 @@ Property | Rating
 Key | Command | Description
 --- | --- | ---
 **1** | `impulse 1` | *Equip the [Sniper Rifle](Sniper-Rifle)*
-**2** | `impulse 2` | *Equip the [Sniper Rifle on Full Auto](Sniper-Rifle-on-full-Auto)*
+**2** | `impulse 2` | *Equip the [Sniper Rifle on Full Auto](Sniper-Rifle-on-Full-Auto)*
 **3** | `impulse 3` | *Equip the [Nailgun](Nailgun)*
 **4** | `impulse 4` | *Equip the [Axe](Axe)*
 **5** | `unused` |
