@@ -17,14 +17,17 @@
 [Flamethrower](Flamethrower)<br>
 [Grenade Launcher](Grenade-Launcher)<br>
 [Incendiary Cannon](Incendiary Cannon)<br>
+[Knife](Knife)<br>
 [Medikit](Medikit)<br>
 [Nailgun](Nailgun)<br>
 [Pipebomb Launcher](Pipebomb-Launcher)<br>
 [Railgun](Railgun)<br>
+[Rocket Launcher](Rocket Launcher)<br>
 [Shotgun](Shotgun)<br>
 [Spanner](Spanner)<br>
 [Super Nailgun](Super-Nailgun)<br>
 [Super Shotgun](Super-Shotgun)<br>
+[Tranquiliser Gun](Tranquiliser-Gun)<br>
 
 **Reference**<br>
 [Default bindings](Default-bindings)<br>
