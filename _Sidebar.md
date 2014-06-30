@@ -42,6 +42,10 @@
 [Nail Grenade](Nail-Grenade)<br>
 [Napalm Grenade](Napalm-Grenade)<br>
 
+**Utilities**<br>
+[Dispenser](Dispenser)<br>
+[Sentry Gun](Sentry-Gun)<br>
+
 **Reference**<br>
 [Default bindings](Default-bindings)<br>
 [Useful aliases](Useful-aliases)<br>
