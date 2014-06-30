@@ -1,6 +1,6 @@
 ![Scout](http://classicfortress.net/images/scout.png "Scout")
 
-The scout is by far the fastest class. Aided by [caltrop canisters](Caltrop-Canisters) and [concussion grenades](Concussion-Grenade) that slows the enemy down significantly, the scout makes the perfect flag carrier.
+The Scout is by far the fastest class. Aided by [Caltrop Canisters](Caltrop-Canisters) and [Concussion Grenades](Concussion-Grenade) that slows the enemy down significantly, the scout makes the perfect flag carrier.
 
 Property | Rating
 --- | ---
@@ -12,14 +12,14 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip the [nailgun](Nailgun)*
-**2** | `impulse 2` | *Equip the [shotgun](Shotgun)*
+**1** | `impulse 1` | *Equip the [Nailgun](Nailgun)*
+**2** | `impulse 2` | *Equip the [Shotgun](Shotgun)*
 **3** | `unused` |
-**4** | `impulse 4` | *Equip the [axe](Axe)*
+**4** | `impulse 4` | *Equip the [Axe](Axe)*
 **5** | `impulse 5` | *Scanner settings menu*
 **e** | `special` | *Toggle scanner on/off*
-**mouse2** | `+gren1` | *Throw a [concussion grenade](Concussion-Grenade)*
-**f** | `+gren2` | *Throw [caltrop canisters](Caltrop-Canisters)*
+**mouse2** | `+gren1` | *Throw a [Concussion Grenade](Concussion-Grenade)*
+**f** | `+gren2` | *Throw [Caltrop Canisters](Caltrop-Canisters)*
 
 ## Class specific aliases
 Alias | Description
