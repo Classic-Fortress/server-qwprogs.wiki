@@ -3,6 +3,6 @@ The Tranquiliser Gun is the primary weapon of the [Spy](Spy). While it does very
 Property | Rating
 --- | ---
 **Ingame image** | ![Tranquiliser Gun](http://classicfortress.net/images/shotgun.png "Tranquiliser Gun")
-**Type** | Instant hit
+**Type** | Projectile
 **Range** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
 **Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)![](http://classicfortress.net/images/star-empty.png)
