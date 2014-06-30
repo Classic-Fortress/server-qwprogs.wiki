@@ -14,6 +14,7 @@
 **Weapons**<br>
 [Assault Cannon](Assault-Cannon)<br>
 [Axe](Axe)<br>
+[Detpack](Detpack)<br>
 [Flamethrower](Flamethrower)<br>
 [Grenade Launcher](Grenade-Launcher)<br>
 [Incendiary Cannon](Incendiary Cannon)<br>
