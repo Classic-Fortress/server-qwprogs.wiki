@@ -24,6 +24,8 @@
 [Railgun](Railgun)<br>
 [Rocket Launcher](Rocket Launcher)<br>
 [Shotgun](Shotgun)<br>
+[Sniper Rifle](Sniper-Rifle)<br>
+[Sniper Rifle on Full Auto](Sniper-Rifle-on-Full-Auto)<br>
 [Spanner](Spanner)<br>
 [Super Nailgun](Super-Nailgun)<br>
 [Super Shotgun](Super-Shotgun)<br>
