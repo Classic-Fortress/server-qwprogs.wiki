@@ -1,4 +1,4 @@
-The shotgun is the secondary weapon of the [scout](Scout) and the third weapon of the [soldier](Soldier), [pyro](Pyro), [demolitions man](Demolitions-Man), [heavy weapons guy](Heavy-Weapons-Guy) and [medic](Combat Medic). It is one of the weakest weapons of Classic Fortress, but is better at mid range than the [nailgun](nailgun) due to its instant hits. The shotgun loses damage over long ranges and is not suitable for long range combat.
+The Shotgun is the secondary weapon of the [Scout](Scout) and the third weapon of the [Soldier](Soldier), [Pyro](Pyro), [Demolitions Man](Demolitions-Man), [Heavy Weapons Guy](Heavy-Weapons-Guy) and [Medic](Combat Medic). It is one of the weakest weapons, but is better at mid range than the [Nailgun](nailgun) due to its instant hits. The Shotgun loses damage over long ranges and is not suitable for long range combat.
 
 Property | Rating
 --- | ---
