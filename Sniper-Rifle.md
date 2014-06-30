@@ -2,7 +2,7 @@ The Sniper Rifle is the primary weapon of the [Sniper](Sniper). It has the poten
 
 Property | Rating
 --- | ---
-**Ingame image** | ![Assault Cannon](http://classicfortress.net/images/assault-cannon.png "Assault Cannon")
+**Ingame image** | ![Sniper Rifle](http://classicfortress.net/images/sniper-rifle.png "Sniper Rifle")
 **Type** | Instant hit
 **Range** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)
 **Damage** | ![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)![](http://classicfortress.net/images/star-gold.png)
