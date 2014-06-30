@@ -31,6 +31,17 @@
 [Super Shotgun](Super-Shotgun)<br>
 [Tranquiliser Gun](Tranquiliser-Gun)<br>
 
+**Grenades**<br>
+[Caltrop Canisters](Caltrop-Canisters)<br>
+[Concussion Grenade](Concussion-Grenade)<br>
+[EMP Grenade](EMP-Grenade)<br>
+[Flare](Flare)<br>
+[Gas Grenade](Gas-Grenade)<br>
+[Hand Grenade](Hand-Grenade)<br>
+[Mirv Grenade](Mirv-Grenade)<br>
+[Nail Grenade](Nail-Grenade)<br>
+[Napalm Grenade](Napalm-Grenade)<br>
+
 **Reference**<br>
 [Default bindings](Default-bindings)<br>
 [Useful aliases](Useful-aliases)<br>
