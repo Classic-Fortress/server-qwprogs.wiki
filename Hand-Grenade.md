@@ -1,4 +1,4 @@
-The Hand Grenade is the primary grenade for all classes except the [Scout](Scout). It does what it's supposed to do, damage. No more, no less.
+The Hand Grenade is the primary grenade for all classes except the [Scout](Scout). It does what it's supposed to do. Damage. No more, no less.
 
 Property | Rating
 --- | ---
