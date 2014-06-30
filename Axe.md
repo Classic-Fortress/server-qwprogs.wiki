@@ -1,4 +1,4 @@
-The axe is the melee weapon of choice for all classes except the [medic](Combat-Medic), [spy](Spy), [engineer](Engineer). It has very short range and does even less damage than the [shotgun](Shotgun). Only use this weapon to humiliate your opponent or if you have no ammo at all for your other weapons.
+The Axe is the melee weapon of choice for all classes except the [Medic](Combat-Medic), [Spy](Spy) and [Engineer](Engineer). It has very short range and does even less damage than the [Shotgun](Shotgun). Only use this weapon to humiliate your opponent or if you have no ammo at all for your other weapons.
 
 Property | Rating
 --- | ---
