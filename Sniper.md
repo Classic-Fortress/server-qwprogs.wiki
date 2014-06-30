@@ -1,6 +1,6 @@
 ![Sniper](http://classicfortress.net/images/sniper.png "Sniper")
 
-The sniper can one shot kill any class from a large distance using his [sniper rifle](Sniper-Rifle) with zoom, and makes a great support player to aid both the offense and defense of his team.
+The Sniper can one-shot kill any class from a large distance using his [Sniper Rifle](Sniper-Rifle) with zoom, and makes a great support player to aid both the offense and defense of his team.
 
 Property | Rating
 --- | ---
@@ -12,14 +12,14 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip the [sniper rifle](Sniper-Rifle)*
-**2** | `impulse 2` | *Equip the [sniper rifle on full auto](Sniper-Rifle-on-full-Auto)*
-**3** | `impulse 3` | *Equip the [nailgun](Nailgun)*
-**4** | `impulse 4` | *Equip the [axe](Axe)*
+**1** | `impulse 1` | *Equip the [Sniper Rifle](Sniper-Rifle)*
+**2** | `impulse 2` | *Equip the [Sniper Rifle on Full Auto](Sniper-Rifle-on-full-Auto)*
+**3** | `impulse 3` | *Equip the [Nailgun](Nailgun)*
+**4** | `impulse 4` | *Equip the [Axe](Axe)*
 **5** | `unused` |
 **e** | `special` | *Set autozoom mode / zoom toggle*
-**mouse2** | `+gren1` | *Throw a [hand grenade](Hand-Grenade)*
-**f** | `+gren2` | *Throw a [flare](Flare)*
+**mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
+**f** | `+gren2` | *Throw a [Flare](Flare)*
 
 ## Class specific aliases
 Alias | Description
