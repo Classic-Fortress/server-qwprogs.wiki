@@ -1,6 +1,6 @@
 ![Engineer](http://classicfortress.net/images/engineer.png "Engineer")
 
-The Engineer is a defensive player. By himself, he is an easy prey with low armor and low damage. But with a fully upgraded sentry gun, the Engineer is a defensive force to be reckoned with.
+The Engineer is a defensive player. By himself, he is an easy prey with low armor and low damage. But with a fully upgraded [Sentry Gun](Sentry-Gun), the Engineer is a defensive force to be reckoned with.
 
 Property | Rating
 --- | ---
@@ -17,7 +17,7 @@ Key | Command | Description
 **3** | `unused` |
 **4** | `impulse 4` | *Equip the [Spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner)*
 **5** | `impulse 5` | *Build/destroy menu*
-**e** | `special` | *Detonate dispenser*
+**e** | `special` | *Detonate Dispenser*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw an [EMP Grenade](EMP-Grenade)*
 
@@ -25,8 +25,8 @@ Key | Command | Description
 Alias | Description
 --- | ---
 `build` | *Show build/destroy menu*
-`detdispenser` | *Detonate dispenser*
-`detsentry` | *Detonate sentry gun*
+`detdispenser` | *Detonate Dispenser*
+`detsentry` | *Detonate [Sentry Gun](Sentry-Gun)*
 
 ## Class information
 Open action menus for your dispenser and sentry gun by hitting them with the [Spanner](Spanner).
