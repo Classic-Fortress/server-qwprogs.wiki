@@ -57,13 +57,8 @@ Key | Command | Description
 **2** | `impulse 2` | *Weapon slot 2 / secondary weapon*
 **3** | `impulse 3` | *Weapon slot 3*
 **4** | `impulse 4` | *Weapon slot 4 / melee weapon*
-
-### Grenade handling
-Key | Command | Description
---- | --- | ---
-**mouse2** | `+gren1` | *Throw primary grenade*
-**f** | `+gren2` | *Throw secondary grenade*
-**shift** | `grenswitch` | *Switch between primary/secondary grenade*
+**mouse2** | `+gren1` | *Prime/throw primary grenade*
+**f** | `+gren2` | *Prime/throw secondary grenade*
 
 ### Class dependent bindings
 Key | Command | Description
