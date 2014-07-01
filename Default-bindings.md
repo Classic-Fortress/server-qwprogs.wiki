@@ -30,12 +30,11 @@ Key | Command | Description
 Key | Command | Description
 --- | --- | ---
 **mouse1** | `+attack` | *Fire equipped weapon*
-**mouse2** | `+gren1` | *Throw primary grenade*
-**f** | `+gren2` | *Throw secondary grenade*
+**mouse2** | `gren1` | *Prime/throw primary grenade*
+**f** | `gren2` | *Prime/throw secondary grenade*
 **mwheelup** | `weapprev` | *Equip previous weapon*
 **mwheeldown** | `weapnext` | *Equip next weapon*
 **q** | `weaplast` | *Equip last weapon*
-**shift** | `grenswitch` | *Switch between primary/secondary grenade*
 **r** | `reload` | *Reload equipped weapon (if possible)*
 **1** | `impulse 1` | *Weapon slot 1 / primary weapon*
 **2** | `impulse 2` | *Weapon slot 2 / secondary weapon*
