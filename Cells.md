@@ -7,4 +7,4 @@ Class | Weapon/Action | Cells used
 [Scout](Scout) | [Scanner](Scanner) | 1 per second
 [Engineer](Engineer) | Build [Dispenser](Dispenser)<br>Build [Sentry Gun](Sentry-Gun) | 125<br>130
 [Pyro](Pyro) | [Flamethrower](Flamethrower) | 1 per flame
-[HWGuy](Heavy-Weapons-Guy) | [Assault Cannon](Assault-Cannon) | 7 to start
+[HWGuy](Heavy-Weapons-Guy) | [Assault Cannon](Assault-Cannon) | 7 to power up
