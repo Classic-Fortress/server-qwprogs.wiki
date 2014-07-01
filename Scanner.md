@@ -1,0 +1,1 @@
+The Scanner is used by the [Scout](Scout) to detect enemies, the enemy [flag](Flag) and the own team's [flag](Flag). It consumes [cells](Cells) while turned on. The Scanner can be enabled by pressing the `special` button (default `e`) and the Scanner settings menu can be reached by pressing `5`.
