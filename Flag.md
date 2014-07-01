@@ -1,0 +1,3 @@
+![Blue Flag](http://classicfortress.net/images/blue-flag.png "Blue Flag") ![Red Flag](http://classicfortress.net/images/red-flag.png "Red Flag")
+
+The objective in Classic Fortress is to take the other team's flag and bring it back to the home base. Capturing the flag will give each player on the team 10 frags. On some maps, the flag capturer will get restored armor and health upon capping the flag.
