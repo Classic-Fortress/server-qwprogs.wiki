@@ -7,7 +7,7 @@ Armor type | Absorbs | Max
 Red | 80% | 200
 Yellow | 60% | 150
 Green | 30% | 100
->Armor types and how much they absorb<br>as well as maximal armor points.
+>Armor types and how much damage they<br>absorb as well as maximum armor points.
 
 Class | Start | Max | Start | Max
 --- | --- | --- | --- | ---
@@ -20,4 +20,4 @@ Class | Start | Max | Start | Max
 [Pyro](Pyro) | Yellow | Yellow | 50 | 150
 [Spy](Spy) | Yellow | Yellow | 25 | 100
 [Engineer](Engineer) | Green | Yellow | 25 | 50
->Classes and their starting/maximal armor type and<br>starting/maximal armor points respectively.
+>Classes and their starting/maximal armor type and<br>starting/maximum armor points respectively.
