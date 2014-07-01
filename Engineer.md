@@ -29,4 +29,4 @@ Alias | Description
 `detsentry` | *Detonate [Sentry Gun](Sentry-Gun)*
 
 ## Class information
-Open action menus for your [Dispenser](Dispenser) and [Sentry Gun](Sentry-Gun) by hitting them with the [Spanner](Spanner). The Engineer can create ammo by using the ``dropammo`` command. This consumes cells.
+Open action menus for your [Dispenser](Dispenser) and [Sentry Gun](Sentry-Gun) by hitting them with the [Spanner](Spanner). The Engineer can create ammo by using the ``dropammo`` command. This consumes cells. More about this on the [Ammobox](Ammoboxes) information page.
