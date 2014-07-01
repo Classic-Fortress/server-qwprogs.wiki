@@ -28,3 +28,6 @@ Alias | Description
 `scane` | *Toggle scanning of enemies on/off*
 `scanf` | *Toggle scanning of friendlies on/off*
 `scansound` | *Toggle scanner sound on/off*
+
+## Class information
+The Scout is the only class that can disarm a [Detpack](Detpack). To do this, stand on the detpack and look at it. It will disarm in 3 seconds.
