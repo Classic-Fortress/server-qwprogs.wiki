@@ -17,7 +17,7 @@ Key | Command | Description
 **3** | `unused` |
 **4** | `impulse 4` | *Equip the [Spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner)*
 **5** | `impulse 5` | *Build/destroy menu*
-**e** | `special` | *Detonate Dispenser*
+**e** | `special` | *Detonate [Dispenser](Dispenser)*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw an [EMP Grenade](EMP-Grenade)*
 
@@ -25,8 +25,8 @@ Key | Command | Description
 Alias | Description
 --- | ---
 `build` | *Show build/destroy menu*
-`detdispenser` | *Detonate Dispenser*
+`detdispenser` | *Detonate [Dispenser](Dispenser)*
 `detsentry` | *Detonate [Sentry Gun](Sentry-Gun)*
 
 ## Class information
-Open action menus for your dispenser and sentry gun by hitting them with the [Spanner](Spanner).
+Open action menus for your [Dispenser](Dispenser) and [Sentry Gun](Sentry-Gun) by hitting them with the [Spanner](Spanner).
