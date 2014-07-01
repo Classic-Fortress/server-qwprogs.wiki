@@ -44,6 +44,7 @@
 [Napalm Grenade](Napalm-Grenade)<br>
 
 **Ammunition**<br>
+[Ammoboxes](Ammoboxes)<br>
 [Cells](Cells)<br>
 [Nails](Nails)<br>
 [Rockets](Rockets)<br>
