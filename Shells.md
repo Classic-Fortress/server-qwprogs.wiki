@@ -1,6 +1,6 @@
 ![Shells](http://classicfortress.net/images/shells.png "Shells")
 
-Shells are used by all instant hit weapons. One box of shells contains 40 shells.
+Shells are used by all instant hit weapons and the non-explosive projectile weapons. One box of shells contains 40 shells.
 
 Weapon | Shells used
 --- | ---
