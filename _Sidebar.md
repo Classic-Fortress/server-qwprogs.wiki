@@ -43,8 +43,21 @@
 [Nail Grenade](Nail-Grenade)<br>
 [Napalm Grenade](Napalm-Grenade)<br>
 
+**Ammunition**<br>
+[Cells](Cells)<br>
+[Nails](Nails)<br>
+[Rockets](Rockets)<br>
+[Shells](Shells)<br>
+
+**Items**<br>
+[Armor](Armor)<br>
+[Backpack](Backpack)<br>
+[Flag](Flag)<br>
+[Health Pack](Health-Pack)<br>
+
 **Utilities**<br>
 [Dispenser](Dispenser)<br>
+[Scanner](Scanner)<br>
 [Sentry Gun](Sentry-Gun)<br>
 
 **Reference**<br>
