@@ -16,7 +16,7 @@ Key | Command | Description
 **2** | `impulse 2` | *Equip the [Super Shotgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Super-Shotgun)*
 **3** | `unused` |
 **4** | `impulse 4` | *Equip the [Spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner)*
-**5** | `impulse 5` | *Build/destroy menu*
+**5** | `menu` | *Build/destroy menu*
 **e** | `special` | *Detonate [Dispenser](Dispenser)*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw an [EMP Grenade](EMP-Grenade)*
@@ -24,7 +24,6 @@ Key | Command | Description
 ## Class specific aliases
 Alias | Description
 --- | ---
-`build` | *Show build/destroy menu*
 `detdispenser` | *Detonate [Dispenser](Dispenser)*
 `detsentry` | *Detonate [Sentry Gun](Sentry-Gun)*
 
