@@ -32,5 +32,5 @@ Alias | Description
 ## Class specific settings
 Command | Description
 --- | ---
-`setinfo zf <fov>` | *The default zoom fov which zoomtoggle zooms to (defaults to 30)*
-`setinfo zs <fov>` | *The fov increments/decrements used by zoomin/zoomout (defaults to 5)*
+`setinfo zf <fov>` | *The default zoom fov which zoomtoggle<br>zooms to (defaults to 30)*
+`setinfo zs <fov>` | *The fov increments/decrements used by<br>zoomin/zoomout (defaults to 5)*
