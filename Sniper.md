@@ -17,23 +17,20 @@ Key | Command | Description
 **3** | `impulse 3` | *Equip the [Nailgun](Nailgun)*
 **4** | `impulse 4` | *Equip the [Axe](Axe)*
 **5** | `unused` |
-**e** | `special` | *Set autozoom mode / zoom toggle*
-**mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
+**e** | `special` | *Toggle zoom mode*
+**mousewheel up** | `zoomin` | *Zoom in (while in zoom mode)*
+**mousewheel down** | `zoomout` | *Zoom out (while in zoom mode)*
 **f** | `+gren2` | *Throw a [Flare](Flare)*
 
 ## Class specific aliases
 Alias | Description
 --- | ---
-`zoomtoggle` | *Change autozoom mode / zoom toggle*
-`zoomset2x` | *Set autozoom to 2x / zoom to 2x*
-`zoomset4x` | *Set autozoom to 4x / zoom to 4x*
-`zoomsetoff` | *Turn off autozoom / zoom out*
+`zoomtoggle` | *Toggle zoom mode*
+`zoomin` | *Zoom in (for adjusting zoom while in zoom mode)*
+`zoomout` | *Zoom out (for adjusting zoom while in zoom mode)*
 
 ## Class specific settings
 Command | Description
 --- | ---
-`setinfo zk <0/1>` | *Toggles the use of `special` as a zoom toggle instead of changing autozoom mode*
-`setinfo zi <0/1>` | *Instant zooming instead of smooth zooming with 20 fov increments*
-`setinfo zr <0/1>` | *Reverses the zoom order to default => 2x => 4x*
-`setinfo z2x <fov>` | *Sets the fov used for the 2x zoom mode (defaults to 40)*
-`setinfo z4x <fov>` | *Sets the fov used for the 4x zoom mode (defaults to 20)*
+`setinfo zf <fov>` | *The default zoom fov which zoomtoggle zooms to (defaults to 30)*
+`setinfo zs <fov>` | *The fov increments/decrements used by zoomin/zoomout (defaults to 5)*
