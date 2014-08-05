@@ -17,6 +17,6 @@ Key | Command | Description
 **3** | `impulse 3` | *Equip the [Shotgun](Shotgun)*
 **4** | `impulse 4` | *Equip the [Axe](Axe)*
 **5** | `unused` |
-**e** | `unused` |
+**e** | `special` | *Toggle [Assault Cannon](Assault-Cannon) spin mode*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw a [Mirv Grenade](Mirv-Grenade)*
