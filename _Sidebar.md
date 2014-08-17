@@ -65,5 +65,6 @@
 [Default bindings](Default-bindings)<br>
 [Useful aliases](Useful-aliases)<br>
 [Useful settings](Useful-settings)<br>
+[Reloading](Reloading-weapons)<br>
 [Features](Features)<br>
 [Changelog](Changelog)
