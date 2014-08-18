@@ -15,7 +15,7 @@
 1. Run ``nano ~/.cfortsv/server.conf`` and edit the settings from top to bottom.
 1. Run ``nano ~/.cfortsv/qtv.conf`` and edit the settings from top to bottom.
 1. Run ``nano ~/.cfortsv/qwfwd.conf`` and edit the settings from top to bottom.<br>
-(Optional: run ``nano ~/cfortsv/start_servers.sh`` and edit the settings at the top of the file.)
+(Optional: run ``nano ~/cfortsv/start_servers.sh`` and edit the settings at the top.)
 1. Run ``./start_servers.sh`` and connect!
 
 ### Updating your server (Linux only)
