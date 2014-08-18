@@ -10,7 +10,7 @@
 ## Linux
 
 1. Download the [Linux server install script](https://raw.githubusercontent.com/Classic-Fortress/server-installer-linux/master/install_cfortsv.sh).
-1. Issue ``chmod +x install_cfortsv.sh``
+1. Run ``chmod +x install_cfortsv.sh``
 1. Run ``./install_cfortsv.sh``
 1. Run ``nano ~/.cfortsv/server.conf`` and edit the settings from top to bottom.
 1. Run ``nano ~/.cfortsv/qtv.conf`` and edit the settings from top to bottom.
@@ -20,8 +20,8 @@
 
 ### Updating your server (Linux only)
 
-* Update the server/mod/proxy binaries by typing ``./update_binaries.sh``
-* Update the server configuration by typing ``./update_configs.sh``
+* Update the server/mod/proxy binaries by running ``./update_binaries.sh``
+* Update the server configuration by running ``./update_configs.sh``
 * Update the map pack by running ``./update_maps.sh``
 * Download a specific map (+ its media files) by running ``./getmap.sh <map name>``
 
