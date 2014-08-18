@@ -27,7 +27,7 @@
 
 ### Frequently Asked Questions
 
-**Q:** I got this message "Could not start mvdsv due to 32-bit glibc missing" - how do I solve that?<br>
+**Q:** How do I fix this? "Could not start mvdsv due to 32-bit glibc missing"<br>
 **A:** You need to install 32-bit GNU libraries. There are a few ways to do this:
 
 * apt-get: ``sudo apt-get install libc6-i386``
