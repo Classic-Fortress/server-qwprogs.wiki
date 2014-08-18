@@ -23,7 +23,7 @@
 * Update the server/mod/proxy binaries by typing ``./update_binaries.sh``
 * Update the server configuration by typing ``./update_configs.sh``
 * Update the map pack by running ``./update_maps.sh``
-* Download a specific map (and its required media files) by running ``./getmap.sh <map name>``
+* Download a specific map (+ its media files) by running ``./getmap.sh <map name>``
 
 ### Frequently Asked Questions
 
