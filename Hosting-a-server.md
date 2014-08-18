@@ -27,9 +27,19 @@
 
 Run ``crontab -e`` and add the following line to the bottom of your crontab:
 
-``*/5 * * * * /home/<user>/cfortsv/start_servers.sh --silent``
+    */5 * * * * /home/<user>/cfortsv/start_servers.sh --silent
 
-This will start your servers (if not already running) once every five minutes.
+This will start your servers (if not already running) once every five minutes. Don't forget to change ``<user>`` to your actual user.
+
+### Auto update server (Linux only)
+
+You can make the server automatically update itself by putting the following in your crontab:
+
+    30 4 * * * /home/<user>/cfortsv/update_configs.sh --silent
+    45 4 * * * /home/<user>/cfortsv/update_binaries.sh --silent
+    0 5 * * * /home/<user>/cfortsv/update_maps.sh --silent
+
+Don't forget to change ``<user>`` to your actual user.
 
 ### Frequently Asked Questions
 
