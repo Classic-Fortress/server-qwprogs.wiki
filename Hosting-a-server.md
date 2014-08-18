@@ -1,0 +1,37 @@
+# Hosting a server
+
+## Windows
+
+1. Download the [Windows server online installer](https://github.com/Classic-Fortress/server-installer-win32/raw/master/Binaries/cfortsv.exe) and install.
+1. Open ``C:\cfortsv\fortress\config.cfg`` and edit the settings from top to bottom.
+1. Open ``C:\cfortsv\qwfwd\config.cfg`` and edit the settings from top to bottom.
+1. Launch ``C:\cfortsv\mvdsv.exe`` and connect!
+
+## Linux
+
+1. Download the [Linux server install script](https://raw.githubusercontent.com/Classic-Fortress/server-installer-linux/master/install_cfortsv.sh).
+1. Issue ``chmod +x install_cfortsv.sh``
+1. Run ``./install_cfortsv.sh``
+1. Run ``nano ~/.cfortsv/server.conf`` and edit the settings from top to bottom.
+1. Run ``nano ~/.cfortsv/qtv.conf`` and edit the settings from top to bottom.
+1. Run ``nano ~/.cfortsv/qwfwd.conf`` and edit the settings from top to bottom.
+(Optional: run ``nano ~/cfortsv/start_servers.sh`` and edit the settings at the top of the file.)
+1. Run ``./start_servers.sh`` and connect!
+
+### Updating your server (Linux only)
+
+* Update the server/mod/proxy binaries by typing ``./update_binaries.sh``
+* Update the server configuration by typing ``./update_configs.sh``
+* Update the map pack by running ``./update_maps.sh``
+* Download a specific map (and its required media files) by running ``./getmap.sh <map name>``
+
+### Frequently Asked Questions
+
+Q: I got this message "Could not start mvdsv due to 32-bit glibc missing" - how do I solve that?
+A: You need to install 32-bit GNU libraries. There are a few ways to do this:
+
+* apt-get: ``sudo apt-get install libc6-i386``
+* yum: ``yum install glibc.i686``
+* zypper: ``zypper in glibc-devel-32bit``
+
+If you don't have any package manager, try using [Google](http://www.google.com).
