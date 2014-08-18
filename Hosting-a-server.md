@@ -1,5 +1,3 @@
-# Hosting a server
-
 ## Windows
 
 1. Download the [Windows server online installer](https://github.com/Classic-Fortress/server-installer-win32/raw/master/Binaries/cfortsv.exe) and install.
