@@ -23,6 +23,14 @@
 * Update the map pack by running ``./update_maps.sh``
 * Download a specific map (+ its media files) by running ``./getmap.sh <map name>``
 
+### Auto start server (Linux only)
+
+Run ``crontab -e`` and add the following line to the bottom of your crontab:
+
+``*/5 * * * * /home/<user>/cfortsv/start_servers.sh --silent``
+
+This will start your servers (if not already running) once every five minutes.
+
 ### Frequently Asked Questions
 
 **Q:** How do I fix this? _"Could not start mvdsv due to 32-bit glibc missing"_<br>
