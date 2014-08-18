@@ -61,10 +61,13 @@
 [Scanner](Scanner)<br>
 [Sentry Gun](Sentry-Gun)<br>
 
+**Guides**<br>
+[Hosting a server](Hosting-a-server)<br>
+[Reloading](Reloading-weapons)<br>
+
 **Reference**<br>
 [Default bindings](Default-bindings)<br>
 [Useful aliases](Useful-aliases)<br>
 [Useful settings](Useful-settings)<br>
-[Reloading](Reloading-weapons)<br>
 [Features](Features)<br>
 [Changelog](Changelog)
