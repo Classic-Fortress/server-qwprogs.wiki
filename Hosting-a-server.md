@@ -43,11 +43,11 @@ Don't forget to change ``<user>`` to your actual user.
 
 ### Frequently Asked Questions
 
-**Q:** How do I fix this? _"Could not start mvdsv due to 32-bit glibc missing"_<br>
-**A:** You need to install 32-bit GNU libraries. There are a few ways to do this:
-
-* apt-get: ``sudo apt-get install libc6-i386``
-* yum: ``yum install glibc.i686``
-* zypper: ``zypper in glibc-devel-32bit``
-
-If you don't have any package manager, try using [Google](http://www.google.com).
+>**Q:** How do I fix this? _"Could not start mvdsv due to 32-bit glibc missing"_<br>
+>**A:** You need to install 32-bit GNU libraries. There are a few ways to do this:
+>
+>* apt-get: ``sudo apt-get install libc6-i386``
+>* yum: ``yum install glibc.i686``
+>* zypper: ``zypper in glibc-devel-32bit``
+>
+>If you don't have any package manager, try using [Google](http://www.google.com).
