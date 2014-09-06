@@ -6,6 +6,11 @@ Command | Description
 ``/cf_autoid`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
 ``/cf_grentimers`` | Grenade timers (0 = off, 1 = on, 2 = disable timer sound).
 
+## Gameplay
+Command | Description
+--- | ---
+``/menu`` | Class special menu*.
+
 \* Not usable by [Sniper](Sniper), [Soldier](Soldier), [Combat Medic](Combat-Medic), [Heavy Weapons Guy](Heavy-Weapons-Guy) or [Pyro](Pyro).
 
 ## Map voting
@@ -31,6 +36,9 @@ Command | Description
 ``weapnext`` | Next weapon.
 ``weapprev`` | Previous weapon.
 ``weaplast`` | Last weapon (also used to cancel disguise/build).
+``reload1`` | Reload slot 1.
+``reload2`` | Reload slot 2.
+``reload3`` | Reload slot 3.
 ``reloadnext`` | Reload current weapon, then slot 1, 2 and 3 in order.
 ``/gren1`` | Prime + throw primary grenade (one click each).
 ``/gren2`` | Prime + throw secondary grenade (one click each).
