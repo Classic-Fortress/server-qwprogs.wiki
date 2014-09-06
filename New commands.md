@@ -6,7 +6,7 @@ Command | Description
 ``/cf_autoid`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
 ``/cf_grentimers`` | Grenade timers (0 = off, 1 = on, 2 = disable timer sound).
 
-\* Not applicable for Sniper, Soldier, Medic, HWGuy and Pyro.
+\* Not usable by [Sniper](Sniper), [Soldier](Soldier), [Combat Medic](Combat-Medic), [Heavy Weapons Guy](Heavy-Weapons-Guy) and [Pyro](Pyro).
 
 ## Map voting
 Command | Description
@@ -36,7 +36,7 @@ Command | Description
 ``/gren2`` | Prime + throw secondary grenade (one click each).
 ``/grenswitch`` | Switch ``+gren1/+gren2`` and ``gren1/gren2`` without rebinding.
 
-\*\* Not applicable for Scout and Engineer.
+\*\* Not usable by [Scout](Scout) and [Engineer](Engineer).
 
 ## Scout
 Command | Description
