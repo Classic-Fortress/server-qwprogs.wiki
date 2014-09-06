@@ -1,10 +1,12 @@
 ## General
 Command | Description
 --- | ---
-``/menu`` | Class special menu**.
+``/menu`` | Class special menu*.
 ``/changeteam`` | Bring up menu for changing team.
 ``/cf_autoid`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
 ``/cf_grentimers`` | Grenade timers (0 = off, 1 = on, 2 = disable timer sound).
+
+\* Not applicable for Sniper, Soldier, Medic, HWGuy and Pyro.
 
 ## Map voting
 Command | Description
@@ -20,11 +22,11 @@ Command | Description
 --- | ---
 ``/slot1`` | Primary weapon.
 ``/slot2`` | Secondary weapon.
-``/slot3`` | Tertiary weapon*.
+``/slot3`` | Tertiary weapon**.
 ``/slot4`` | Melee weapon.
 ``/+slot1`` | Quick fire primary weapon.
 ``/+slot2`` | Quick fire secondary weapon.
-``/+slot3`` | Quick fire tertiary weapon*.
+``/+slot3`` | Quick fire tertiary weapon**.
 ``/+slot4`` | Quick fire melee weapon.
 ``weapnext`` | Next weapon.
 ``weapprev`` | Previous weapon.
@@ -34,8 +36,7 @@ Command | Description
 ``/gren2`` | Prime + throw secondary grenade (one click each).
 ``/grenswitch`` | Switch ``+gren1/+gren2`` and ``gren1/gren2`` without rebinding.
 
-\* Not applicable for Scout and Engineer.<br />
-\*\* Not applicable for Sniper, Soldier, Medic, HWGuy and Pyro.
+\*\* Not applicable for Scout and Engineer.
 
 ## Scout
 Command | Description
