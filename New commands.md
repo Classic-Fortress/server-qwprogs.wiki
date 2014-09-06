@@ -36,7 +36,7 @@ Command | Description
 ``/gren2`` | Prime + throw secondary grenade (one click each).
 ``/grenswitch`` | Switch ``+gren1/+gren2`` and ``gren1/gren2`` without rebinding.
 
-\*\* Not usable by [Scout](Scout) and [Engineer](Engineer).
+\*\* Not usable by [Scout](Scout) or [Engineer](Engineer).
 
 ## Scout
 Command | Description
