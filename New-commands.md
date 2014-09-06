@@ -3,8 +3,8 @@ Command | Description
 --- | ---
 ``/menu`` | Class special menu**.
 ``/changeteam`` | Bring up menu for changing team.
-``/cf_autoid <0/1/2/3>`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
-``/cf_grentimers <0/1/2>`` | Grenade timers (0 = off, 1 = on, 2 = disable only timer sound).
+``/cf_autoid`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
+``/cf_grentimers`` | Grenade timers (0 = off, 1 = on, 2 = disable timer sound).
 
 ## Map voting
 Command | Description
