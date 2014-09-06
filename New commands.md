@@ -1,0 +1,87 @@
+## General
+Command | Description
+--- | ---
+``/menu`` | Class special menu**.
+``/changeteam`` | Bring up menu for changing team.
+``/cf_autoid <0/1/2/3>`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
+``/cf_grentimers <0/1/2>`` | Grenade timers (0 = off, 1 = on, 2 = disable only timer sound).
+
+## Map voting
+Command | Description
+--- | ---
+``/votenext`` | Vote to start voting for next map (requires 51% of votes).
+``/votetrick`` | Vote to start voting for trick maps (requires 51% of votes).
+``/voterace`` | Vote to start voting for race maps (requires 51% of votes).
+``/forcenext`` | Vote to force map switch to the voted map.
+``/togglevote`` | Toggle the vote menu on/off (shown for 10 seconds).
+
+## Combat
+Command | Description
+--- | ---
+``/slot1`` | Primary weapon.
+``/slot2`` | Secondary weapon.
+``/slot3`` | Tertiary weapon*.
+``/slot4`` | Melee weapon.
+``/+slot1`` | Quick fire primary weapon.
+``/+slot2`` | Quick fire secondary weapon.
+``/+slot3`` | Quick fire tertiary weapon*.
+``/+slot4`` | Quick fire melee weapon.
+``weapnext`` | Next weapon.
+``weapprev`` | Previous weapon.
+``weaplast`` | Last weapon (also used to cancel disguise/build).
+``reloadnext`` | Reload current weapon, then slot 1, 2 and 3 in order.
+``/gren1`` | Prime + throw primary grenade (one click each).
+``/gren2`` | Prime + throw secondary grenade (one click each).
+``/grenswitch`` | Switch ``+gren1/+gren2`` and ``gren1/gren2`` without rebinding.
+
+* Not applicable for Scout and Engineer.
+** Not applicable for Sniper, Soldier, Medic, HWGuy and Pyro.
+
+## Scout
+Command | Description
+--- | ---
+``/dash`` | Initiate a bunny jump.
+
+## Sniper
+Command | Description
+--- | ---
+``/zoomtoggle`` | Toggle zoom mode.
+``/zoomin`` | Zoom in (while in zoom mode).
+``/zoomout`` | Zoom out (while in zoom mode).
+``/cf_zoomfov <fov>`` | Default fov to zoom in to.
+``/cf_zoomsteps <fov> | Zoom in/out with <fov> increments.
+
+## Demoman
+Command | Description
+--- | ---
+``+det255`` | Set detpack with 255 seconds to detonation.
+
+## Combat Medic
+Command | Description
+--- | ---
+``aura`` | Toggle aura on/off.
+
+## Heavy Weapons Guy
+Command | Description
+--- | ---
+``locktoggle`` | Toggle lock of Assault Cannon (keep it spinning without firing).
+``+lock`` | Lock Assault Cannon (keep it spinning without firing).
+
+## Spy
+Command | Description
+--- | ---
+``dlast`` | Use last disguise.
+``denemy`` | Change color to enemy team (if two teams in game).
+``dblue`` | Change color to blue team.
+``dred`` |  Change color to red team.
+``dyellow`` | Change color to yellow team.
+``dgreen`` | Change color to green team.
+``dscout`` | Change skin to Scout.
+``dsniper`` | Change skin to Sniper.
+``dsoldier`` | Change skin to Soldier.
+``ddemoman`` | Change skin to Demoman.
+``dmedic`` | Change skin to Medic.
+``dhwguy`` | Change skin to HWGuy.
+``dpyro`` | Change skin to Pyro.
+``dengineer`` | Change skin to Engineer.
+``dreset`` | Reset disguise.
