@@ -6,7 +6,7 @@ Command | Description
 ``/cf_autoid`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
 ``/cf_grentimers`` | Grenade timers (0 = off, 1 = on, 2 = disable timer sound).
 
-\* Not usable by [Sniper](Sniper), [Soldier](Soldier), [Combat Medic](Combat-Medic), [Heavy Weapons Guy](Heavy-Weapons-Guy) and [Pyro](Pyro).
+\* Not usable by [Sniper](Sniper), [Soldier](Soldier), [Combat Medic](Combat-Medic), [Heavy Weapons Guy](Heavy-Weapons-Guy) or [Pyro](Pyro).
 
 ## Map voting
 Command | Description
