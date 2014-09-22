@@ -1,6 +1,6 @@
 ![Combat Medic](http://classicfortress.net/images/medic.png "Combat Medic")
 
-The Combat Medic supports his team by healing them with his [Medikit](Medikit). He can also poison his enemies with that same weapon. When he is not poisoning or healing people, he tears them to shreds with his powerful [Super Nailgun](Super-Nailgun).
+The Combat Medic supports his team by healing them with his healing aura and [Medikit](Medikit). He can also poison his enemies with that same weapon. When he is not poisoning or healing people, he tears them to shreds with his powerful [Super Nailgun](Super-Nailgun).
 
 Property | Rating
 --- | ---
@@ -17,6 +17,11 @@ Key | Command | Description
 **3** | `impulse 3` | *Equip the [Shotgun](Shotgun)*
 **4** | `impulse 4` | *Equip the [Medikit](Medikit)*
 **5** | `unused` |
-**e** | `unused` |
+**e** | `special` | *Toggle aura on/off*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw a [Concussion Grenade](Concussion-Grenade)*
+
+## Class specific aliases
+Alias | Description
+--- | ---
+`aura` | *Toggle aura on/off*
