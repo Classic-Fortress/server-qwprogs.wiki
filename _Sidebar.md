@@ -61,6 +61,10 @@
 [Scanner](Scanner)<br>
 [Sentry Gun](Sentry-Gun)<br>
 
+**Abilities**<br>
+[Dash](Dash)<br>
+[Healing Aura](Healing-Aura)<br>
+
 **Guides**<br>
 [Hosting a server](Hosting-a-server)<br>
 [Reloading](Reloading-weapons)<br>
