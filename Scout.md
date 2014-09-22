@@ -1,6 +1,6 @@
 ![Scout](http://classicfortress.net/images/scout.png "Scout")
 
-The Scout is by far the fastest class. Aided by [Caltrop Canisters](Caltrop-Canisters) and [Concussion Grenades](Concussion-Grenade) that slows the enemy down significantly, the scout makes the perfect flag carrier.
+The Scout is by far the fastest class. With the special [Dash](Dash) ability, combined with [Caltrop Canisters](Caltrop-Canisters) and [Concussion Grenades](Concussion-Grenade) that slows the enemy down significantly, the scout makes the perfect flag carrier.
 
 Property | Rating
 --- | ---
