@@ -1,6 +1,6 @@
 ![Combat Medic](http://classicfortress.net/images/medic.png "Combat Medic")
 
-The Combat Medic supports his team by healing them with his healing aura and [Medikit](Medikit). He can also poison his enemies with that same weapon. When he is not poisoning or healing people, he tears them to shreds with his powerful [Super Nailgun](Super-Nailgun).
+The Combat Medic supports his team by healing them with his healing aura and [Medikit](Medikit) (which can also be used to poison enemies). When he is not poisoning or healing people, he tears them to shreds with his powerful [Super Nailgun](Super-Nailgun).
 
 Property | Rating
 --- | ---
