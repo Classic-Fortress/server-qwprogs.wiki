@@ -1,0 +1,3 @@
+The Healing Aura is a [Combat Medic](Combat-Medic) special ability that heals any nearby teammate for 5 hp each second. The Healing Aura requires a buffer of 50 [cells](Cells) to activate, and drains 5 [cells](Cells) every second. When teammates are nearby, one [cell](Cells) is consumed for every healed health point (in addition to the baseline 5 [cells](Cells)).
+
+If the [Combat Medic](Combat-Medic) runs out of [cells](Cells), the Healing Aura will be turned off. The [Combat Medic](Combat-Medic) regains 10 [cells](Cells) per second.
