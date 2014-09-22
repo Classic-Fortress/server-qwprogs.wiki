@@ -1,6 +1,6 @@
 ![Pyro](http://classicfortress.net/images/pyro.png "Pyro")
 
-The Pyro is an offensive player that uses pyrotechnics to light his enemies on fire. With a [Flamethrower](Flamethrower), [Incendiary Cannon](Incendiary-Cannon) and [Napalm Grenade](Napalm-Grenade), the pyromaniac is sure to leave noone unburnt.
+The Pyro is an offensive player that uses pyrotechnics to light his enemies on fire. The [Flamethrower](Flamethrower) will put enemies on fire while also knocking them back, making the Pyro a great defensive class. He is also equipped with the [Incendiary Cannon](Incendiary-Cannon) and [Napalm Grenade](Napalm-Grenade), both of which are very effective in combating shadows.
 
 Property | Rating
 --- | ---
