@@ -41,3 +41,14 @@ Alias | Description
 `dhwguy` | *Disguise as [Heavy Weapons Guy](Heavy-Weapons-Guy)*
 `dpyro` | *Disguise as [Pyro](Pyro)*
 `dengineer` | *Disguise as [Engineer](Engineer)*
+
+## Creating your own disguise aliases
+If you want to make an alias that can be used to disguise as a specific class and color, use the following alias template:
+
+    # disguise as team, then as class
+    alias <aliasname> "d<team>; wait; d<class>"
+    # disguise as class, then as team
+    alias <aliasname> "d<class>; wait; d<team>"
+
+### Example "Blue Sniper"
+    alias bsniper "dblue; wait; dsniper"
