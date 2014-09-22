@@ -1,1 +1,1 @@
-Dash is a [Scout](Scout) special ability that boosts him up to 540 speed (the Scout's run speed is 450). This makes for a great way to initialize a bunny hop. It is only usable when current speed is 450 or below.
+Dash is a [Scout](Scout) special ability that boosts him up to 540 speed (the Scout's run speed is 450). This makes for a great way to initialize a bunny hop. It is only usable when current speed is 450 or below. Dash is used by pressing the `special` button (defaults to `e`).
