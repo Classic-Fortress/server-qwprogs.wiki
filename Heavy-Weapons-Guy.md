@@ -20,3 +20,10 @@ Key | Command | Description
 **e** | `special` | *Toggle [Assault Cannon](Assault-Cannon) spin mode*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw a [Mirv Grenade](Mirv-Grenade)*
+
+## Class specific aliases
+Alias | Description
+--- | ---
+`lock` | *Lock the Assault Cannon*
+`unlock` | *Unlock the Assault Cannon*
+`+lock` | *Lock the Assault Cannon while button is pressed*
