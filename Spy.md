@@ -26,3 +26,18 @@ Alias | Description
 --- | ---
 `feign` | *Feign death*
 `sfeign` | *Silently feign death*
+`dlast` | *Disguise as last used disguise*
+`dreset` | *Reset disguise*
+`denemy` | *Disguise as enemy team*
+`dblue` | *Disguise as blue team*
+`dred` | *Disguise as red team*
+`dyellow` | *Disguise as yellow team*
+`dgreen` | *Disguise as green team*
+`dscout` | *Disguise as [Scout](Scout)*
+`dsniper` | *Disguise as [Sniper](Sniper)*
+`dsoldier` | *Disguise as [Soldier](Soldier)*
+`ddemoman` | *Disguise as [Demolitions Man](Demolitions-Man)*
+`dmedic` | *Disguise as [Combat Medic](Combat-Medic)*
+`dhwguy` | *Disguise as [Heavy Weapons Guy](Heavy-Weapons-Guy)*
+`dpyro` | *Disguise as [Pyro](Pyro)*
+`dengineer` | *Disguise as [Engineer](Engineer)*
