@@ -74,6 +74,4 @@
 [List of commands](Commands)<br>
 [Useful aliases](Useful-aliases)<br>
 [Useful settings](Useful-settings)<br>
-[Features](Features)<br>
 [New commands](New-commands)<br>
-[Changelog](Changelog)
