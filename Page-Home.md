@@ -2,4 +2,4 @@
 
 Classic Fortress is an attempt to revitalize the old Team Fortress mod. Contrary to popular belief, Team Fortress for QuakeWorld was the first Team Fortress mod (not Team Fortress Classic, which was a remake for Half-Life). Classic Fortress aims to deliver a complete experience with all parts of the user experience carefully improved while preserving the authentic Team Fortress experience. We have improved the server-side modification by rewriting large amounts of code, fixing bugs and adding improvements that make the gaming experience better and more like modern games. Since hardware and network conditions have improved a lot since Team Fortress was originally released, we have decided to rebalance the classes to match the conditions today. If you are unfamiliar with the Team Fortress franchise, please browse our wiki for a few minutes before connecting to a server.
 
-<iframe width="100%" height="315" src="//www.youtube.com/embed/gw247s0oMK0" frameborder="0" allowfullscreen></iframe>
+<iframe width="674" height="379" src="//www.youtube.com/embed/gw247s0oMK0" frameborder="0" allowfullscreen></iframe>
