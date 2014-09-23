@@ -1,3 +1,5 @@
+# Classic Fortress Wiki
+
 Welcome to the Classic Fortress wiki! Browse the pages of this wiki to get to know this game. Use the menu to the right to navigate.
 
 ## Classes
