@@ -6,7 +6,7 @@ We have added weapon slots to Classic Fortress. What this means is that no matte
 
 ## Grenade timers
 
-Back in the day, everybody used an audible grenade timer that shouted out "three, two, one, click" to know when the grenade would explode. This allowed the player to perform advanced grenade jumping tricks. Anyone who did not use this sound would be at a disadvantage. So in Classic Fortress, we've added grenade timers server-side. It displays a ticker in the status bar and plays a clicking sound every second until the grenade explodes.
+Back in the day, everybody used an audible grenade timer that played "three, two, one, click" to know when the grenade would explode. This allowed the player to perform advanced grenade jumping tricks. Anyone who did not use this sound would be at a disadvantage. So in Classic Fortress, we've added grenade timers server-side. It displays a ticker in the status bar and plays a clicking sound every second until the grenade explodes.
 
 ## Responsive menus
 
