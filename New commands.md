@@ -73,7 +73,8 @@ Command | Description
 ## Heavy Weapons Guy
 Command | Description
 --- | ---
-``locktoggle`` | Toggle lock of Assault Cannon (keep it spinning without firing).
+``lock`` | Lock Assault Cannon (keep it spinning without firing).
+``unlock`` | Unlock Assault Cannon.
 ``+lock`` | Lock Assault Cannon (keep it spinning without firing).
 
 ## Spy
