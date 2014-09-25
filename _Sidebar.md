@@ -75,3 +75,4 @@
 [Useful aliases](Useful-aliases)<br>
 [Useful settings](Useful-settings)<br>
 [New commands](New-commands)<br>
+[How to write a bug report](Bug-Report-Template)
