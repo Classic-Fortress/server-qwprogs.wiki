@@ -1,3 +1,5 @@
+# Bug report template
+
 If you have found a bug in Classic Fortress, please use the following bug report template:
 
 ### Template
