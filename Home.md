@@ -51,10 +51,10 @@ Key | Command | Description
 **mwheeldown** | `weapnext` | *Equip next weapon*
 **q** | `weaplast` | *Equip last weapon*
 **r** | `reload` | *Reload equipped weapon (if possible)*
-**1** | `impulse 1` | *Weapon slot 1 / primary weapon*
-**2** | `impulse 2` | *Weapon slot 2 / secondary weapon*
-**3** | `impulse 3` | *Weapon slot 3*
-**4** | `impulse 4` | *Weapon slot 4 / melee weapon*
+**1** | `slot1` | *Weapon slot 1 / primary weapon*
+**2** | `slot2` | *Weapon slot 2 / secondary weapon*
+**3** | `slot3` | *Weapon slot 3 / tertiary weapon*
+**4** | `slot4` | *Weapon slot 4 / melee weapon*
 **mouse2** | `+gren1` | *Prime/throw primary grenade*
 **f** | `+gren2` | *Prime/throw secondary grenade*
 
@@ -62,6 +62,6 @@ Key | Command | Description
 Key | Command | Description
 --- | --- | ---
 **e** | `special` | *Class special ([scout](Scout), [sniper](Sniper), [demoman](Demolitions-Man) and [engineer](Engineer))*
-**5** | `impulse 5` | *Class menu ([scout](Scout), [demoman](Demolitions-Man), [spy](Spy) and [engineer](Engineer))*
+**5** | `menu` | *Class menu ([scout](Scout), [demoman](Demolitions-Man), [spy](Spy) and [engineer](Engineer))*
 
 [View all default bindings](Default-bindings)<br>
