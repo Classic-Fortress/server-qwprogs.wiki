@@ -12,11 +12,11 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip [Tranquiliser Gun](Tranquiliser-Gun)*
-**2** | `impulse 2` | *Equip [Super Shotgun](Super-Shotgun)*
-**3** | `impulse 3` | *Equip [Nailgun](Nailgun)*
-**4** | `impulse 4` | *Equip [Knife](Knife)*
-**5** | `impulse 5` | *Disguise menu*
+**1** | `slot1` | *Equip [Tranquiliser Gun](Tranquiliser-Gun)*
+**2** | `slot2` | *Equip [Super Shotgun](Super-Shotgun)*
+**3** | `slot3` | *Equip [Nailgun](Nailgun)*
+**4** | `slot4` | *Equip [Knife](Knife)*
+**5** | `menu` | *Disguise menu*
 **e** | `special` | *Silently feign death*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw [Gas Grenade](Gas-Grenade)*
