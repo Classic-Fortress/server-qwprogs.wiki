@@ -12,11 +12,10 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip the [Nailgun](Nailgun)*
-**2** | `impulse 2` | *Equip the [Shotgun](Shotgun)*
-**3** | `unused` |
-**4** | `impulse 4` | *Equip the [Axe](Axe)*
-**5** | `impulse 5` | *Scanner settings menu*
+**1** | `slot1` | *Equip the [Nailgun](Nailgun)*
+**2** | `slot2` | *Equip the [Shotgun](Shotgun)*
+**4** | `slot4` | *Equip the [Axe](Axe)*
+**5** | `menu` | *Scanner settings menu*
 **e** | `special` | *Toggle scanner on/off*
 **mouse2** | `+gren1` | *Throw a [Concussion Grenade](Concussion-Grenade)*
 **f** | `+gren2` | *Throw [Caltrop Canisters](Caltrop-Canisters)*
