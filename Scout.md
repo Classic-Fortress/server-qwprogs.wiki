@@ -17,8 +17,8 @@ Key | Command | Description
 **4** | `slot4` | *Equip the [Axe](Axe)*
 **5** | `menu` | *Scanner settings menu*
 **e** | `special` | *Toggle scanner on/off*
-**mouse2** | `+gren1` | *Throw a [Concussion Grenade](Concussion-Grenade)*
-**f** | `+gren2` | *Throw [Caltrop Canisters](Caltrop-Canisters)*
+**mouse2** | `+gren1` | *Throw [Caltrop Canisters](Caltrop-Canisters)*
+**f** | `+gren2` | *Throw  a [Concussion Grenade](Concussion-Grenade)*
 
 ## Class specific aliases
 Alias | Description
