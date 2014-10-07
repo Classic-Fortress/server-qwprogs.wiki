@@ -12,11 +12,10 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip the [Super Nailgun](Super-Nailgun)*
-**2** | `impulse 2` | *Equip the [Super Shotgun](Super-Shotgun)*
-**3** | `impulse 3` | *Equip the [Shotgun](Shotgun)*
-**4** | `impulse 4` | *Equip the [Medikit](Medikit)*
-**5** | `unused` |
+**1** | `slot1` | *Equip the [Super Nailgun](Super-Nailgun)*
+**2** | `slot2` | *Equip the [Super Shotgun](Super-Shotgun)*
+**3** | `slot3` | *Equip the [Shotgun](Shotgun)*
+**4** | `slot4` | *Equip the [Medikit](Medikit)*
 **e** | `special` | *Toggle aura on/off*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw a [Concussion Grenade](Concussion-Grenade)*
