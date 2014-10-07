@@ -19,6 +19,7 @@ Key | Command | Description
 **e** | `special` | *Toggle zoom mode*
 **mousewheel up** | `zoomin` | *Zoom in (while in zoom mode)*
 **mousewheel down** | `zoomout` | *Zoom out (while in zoom mode)*
+**mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw a [Flare](Flare)*
 
 ## Class specific aliases
