@@ -12,11 +12,10 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip the [Sniper Rifle](Sniper-Rifle)*
-**2** | `impulse 2` | *Equip the [Sniper Rifle on Full Auto](Sniper-Rifle-on-Full-Auto)*
-**3** | `impulse 3` | *Equip the [Nailgun](Nailgun)*
-**4** | `impulse 4` | *Equip the [Axe](Axe)*
-**5** | `unused` |
+**1** | `slot1` | *Equip the [Sniper Rifle](Sniper-Rifle)*
+**2** | `slot2` | *Equip the [Sniper Rifle on Full Auto](Sniper-Rifle-on-Full-Auto)*
+**3** | `slot3` | *Equip the [Nailgun](Nailgun)*
+**4** | `slot4` | *Equip the [Axe](Axe)*
 **e** | `special` | *Toggle zoom mode*
 **mousewheel up** | `zoomin` | *Zoom in (while in zoom mode)*
 **mousewheel down** | `zoomout` | *Zoom out (while in zoom mode)*
