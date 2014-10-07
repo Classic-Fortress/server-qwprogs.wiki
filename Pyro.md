@@ -12,11 +12,9 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `impulse 1` | *Equip the [Flamethrower](Flamethrower)*
-**2** | `impulse 2` | *Equip the [Incendiary Cannon](Incendiary-Cannon)*
-**3** | `impulse 3` | *Equip the [Shotgun](Shotgun)*
-**4** | `impulse 4` | *Equip the [Axe](Axe)*
-**5** | `unused` |
-**e** | `unused` |
+**1** | `slot1` | *Equip the [Flamethrower](Flamethrower)*
+**2** | `slot2` | *Equip the [Incendiary Cannon](Incendiary-Cannon)*
+**3** | `slot3` | *Equip the [Shotgun](Shotgun)*
+**4** | `slot4` | *Equip the [Axe](Axe)*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
 **f** | `+gren2` | *Throw a [Napalm Grenade](Napalm-Grenade)*
