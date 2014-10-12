@@ -12,9 +12,9 @@ Property | Rating
 ## Class specific bindings
 Key | Command | Description
 --- | --- | ---
-**1** | `slot1` | *Equip the [Railgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Railgun)*
-**2** | `slot2` | *Equip the [Super Shotgun](https://github.com/Classic-Fortress/server-qwprogs/wiki/Super-Shotgun)*
-**4** | `slot4` | *Equip the [Spanner](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spanner)*
+**1** | `slot1` | *Equip the [Railgun](Railgun)*
+**2** | `slot2` | *Equip the [Super Shotgun](Super-Shotgun)*
+**4** | `slot4` | *Equip the [Spanner](Spanner)*
 **5** | `menu` | *Build/destroy menu*
 **e** | `special` | *Detonate [Dispenser](Dispenser)*
 **mouse2** | `+gren1` | *Throw a [Hand Grenade](Hand-Grenade)*
