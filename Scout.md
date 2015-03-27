@@ -30,3 +30,38 @@ Alias | Description
 
 ## Class information
 The Scout is the only class that can disarm a [Detpack](Detpack). To do this, stand on the detpack and look at it. It will disarm in 3 seconds.
+
+The Scout can also expose enemy spies by touching them.
+
+## Class tips
+The following are in-game class tips that are displayed when spawning as a Scout.
+
+>Use dash (e) to initiate a speed jump.
+
+>To maintain the speed from dash (e), use strafe buttons and keep jumping.
+
+>Drop caltrop canisters (mouse2) to slow the enemy down.
+
+>Concussion grenades (f) throw affected players around in all directions.
+
+>The scout is a great flag capper thanks to his great speed.
+
+>You can perform extreme jumps by throwing a concussion grenade (f) just before it explodes.
+
+>The caltrop canister's (mouse2) slowing effect can be reversed by a medic or by picking up health.
+
+>The concussion grenade (f) effect is active for up to 19 seconds.
+
+>The Medic recovers from consussion grenade (f) effect twice as fast as other classes.
+
+>The Scanner (5) will scan the area for players and flags.
+
+>Use the Scanner menu (5) to choose which teams' players to scan for.
+
+>The Scanner (5) can detect items and players through walls.
+
+>The Scanner (5) consumes 2 cells every other second while active.
+
+>Expose enemy spies by touching them.
+
+>Disarm detpacks by standing on them.
