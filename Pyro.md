@@ -20,7 +20,7 @@ Key | Command | Description
 **f** | `+gren2` | *Throw a [Napalm Grenade](Napalm-Grenade)*
 
 ## Class tips
-The following are in-game class tips that are displayed when spawning as a Scout.
+The following are in-game class tips that are displayed when spawning as a Pyro.
 
 >With its faster rate of fire, and greater accuracy, the shotgun (2) is more useful over long distances.
 
