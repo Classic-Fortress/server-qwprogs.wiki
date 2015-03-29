@@ -38,18 +38,20 @@ Command | Description
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Sniper.
 
->Throw flares (f) to illuminate a dark area.
+>Position yourself strategically so you can easily take cover from incoming fire.
 
 >The sniper rifle (1) does more damage the longer you hold down fire (mouse1).
 
->Use full auto mode (2) to pick off a weak enemy.
+>Use full auto mode sniper rifle (2) to pick off a weak enemy.
 
->Head shots deal double damage.
+>Head shots with the sniper rifle (1) deal double damage.
 
->Leg shots slow your enemy.
+>Leg shots with the sniper rifle (1) slow your enemy.
+
+>Throw flares (f) to illuminate a dark area.
 
 >Zoom in (e) to get a better view of your enemies.
 
->Your mouse sensitivity will automatically adjust to your zoom level.
-
 >Use the mouse wheel to adjust zoom while zoomed in.
+
+>Your mouse sensitivity will automatically adjust to your zoom level.
