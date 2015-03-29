@@ -32,17 +32,21 @@ Open action menus for your [Dispenser](Dispenser) and [Sentry Gun](Sentry-Gun) b
 ## Class tips
 The following are in-game class tips that are displayed when spawning as an Engineer.
 
+>Watch out for spies. A sentry gun will not shoot an enemy spy disguised as a team mate.
+
 >The railgun (1) is accurate on long distances. Use it on stationary objects.
 
 >The super shotgun (2) does the most damage at close ranges.
-
->The engineer can build (5) sentry guns and ammo / armor dispensers.
 
 >Use the spanner (4) on your sentry guns to upgrade, repair, restock or rotate them.
 
 >Use the spanner (4) on your team mates to repair their armor.
 
 >Use the spanner (4) on your dispensers to add ammo and armor.
+
+>The EMP grenade (f) will explode any nearby ammo including pipebombs on the ground.
+
+>The engineer can build (5) sentry guns and ammo / armor dispensers.
 
 >Build (5) your dispenser in a defensive position and detonate (e) it when an enemy is nearby.
 
@@ -53,7 +57,3 @@ The following are in-game class tips that are displayed when spawning as an Engi
 >A sentry gun can be upgraded to level 3, giving it the ability to fire rockets.
 
 >A sentry gun cannot be built on a moving platform.
-
->Watch out for spies. A sentry gun will not shoot an enemy spy disguised as a team mate.
-
->The EMP grenade (f) will explode any nearby ammo including pipebombs on the ground.
