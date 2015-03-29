@@ -30,6 +30,10 @@ Alias | Description
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Heavy Weapons Guy.
 
+>With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
+
+>The super shotgun (2) does the most damage at close ranges.
+
 >The assault cannon takes (1) a while to spin up, use your class special (e) to keep it spinning.
 
 >Avoid concussion grenades, they stop you from standing still, reducing your accuracy.
