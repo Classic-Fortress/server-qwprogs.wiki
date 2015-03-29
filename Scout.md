@@ -36,6 +36,8 @@ The Scout can also expose enemy spies by touching them.
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Scout.
 
+>With its faster rate of fire, and greater accuracy, the shotgun (2) is more useful over long distances.
+
 >Use dash (e) to initiate a speed jump.
 
 >To maintain the speed from dash (e), use strafe buttons and keep jumping.
