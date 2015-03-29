@@ -52,3 +52,30 @@ If you want to make an alias that can be used to disguise as a specific class an
 
 ### Example "Blue Sniper"
     alias bsniper "dblue; wait; dsniper"
+
+## Class tips
+The following are in-game class tips that are displayed when spawning as a Spy.
+
+>With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
+
+>The super shotgun (2) does the most damage at close ranges.
+
+>With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
+
+>The spy can disguise his team and class (5). Sneak past their defences.
+
+>Knife (4) your enemy in the back for 3x damage.
+
+>Use feign death (e) to fool your enemies of your demise.
+
+>Watch out for scouts, they will reveal your true identity if they touch you.
+
+>The tranquiliser gun (1) slows your enemies down.
+
+>Using your weapon or picking up the flag will reveal your true identity.
+
+>The spy can throw grenades (mouse2 & f) without revealing his true identity.
+
+>The gas grenade (f) will annoy your enemies, causing them to hallucinate.
+
+>An enemy sentry gun won't shoot you while you are disguised.
