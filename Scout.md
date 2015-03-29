@@ -29,7 +29,7 @@ Alias | Description
 `scansound` | *Toggle scanner sound on/off*
 
 ## Class information
-The Scout is the only class that can disarm a [Detpack](Detpack). To do this, stand on the detpack and look at it. It will disarm in 3 seconds.
+The Scout is the only class that can disarm a [Detpack](Detpack). To do this, simply stand on the detpack and wait 3 seconds.
 
 The Scout can also expose enemy spies by touching them.
 
