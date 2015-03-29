@@ -29,3 +29,18 @@ Alias | Description
 `+det20` | *Place detpack with 20 second timer*
 `+det50` | *Place detpack with 50 second timer*
 `+det255` | *Place detpack with 255 second timer*
+
+## Class tips
+The following are in-game class tips that are displayed when spawning as a Soldier.
+
+>With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
+
+>Lay your pipe grenades (2) in a bottleneck and keep out of the way. Detonate them with (e).
+
+>Use your MIRV grenades (f) to clear a room or block a bottleneck.
+
+>On some maps, lay your detonation pack (5) near areas blocked by grates to open them.
+
+>When your flag is out, cover it in pipe grenades (2). Detonate (e) before the enemy touches it.
+
+>Your grenade launcher (1) and pipe launcher (2) share a clip. Reload (r) often.
