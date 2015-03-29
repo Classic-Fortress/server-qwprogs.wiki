@@ -33,14 +33,14 @@ Alias | Description
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Demolitions Man.
 
->With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
+>When your flag is out, cover it in pipe grenades (2). Detonate (e) before the enemy touches it.
+
+>Your grenade launcher (1) and pipe launcher (2) share a clip. Reload (r) often.
 
 >Lay your pipe grenades (2) in a bottleneck and keep out of the way. Detonate them with (e).
+
+>With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
 
 >Use your MIRV grenades (f) to clear a room or block a bottleneck.
 
 >On some maps, lay your detonation pack (5) near areas blocked by grates to open them.
-
->When your flag is out, cover it in pipe grenades (2). Detonate (e) before the enemy touches it.
-
->Your grenade launcher (1) and pipe launcher (2) share a clip. Reload (r) often.
