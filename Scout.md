@@ -38,17 +38,7 @@ The following are in-game class tips that are displayed when spawning as a Scout
 
 >With its faster rate of fire, and greater accuracy, the shotgun (2) is more useful over long distances.
 
->Use dash (e) to initiate a speed jump.
-
->To maintain the speed from dash (e), use strafe buttons and keep jumping.
-
->Drop caltrop canisters (mouse2) to slow the enemy down.
-
->Concussion grenades (f) throw affected players around in all directions.
-
->The scout is a great flag capper thanks to his great speed.
-
->You can perform extreme jumps by throwing a concussion grenade (f) just before it explodes.
+>To maintain the speed gained from dash (e), use strafe buttons and keep jumping.
 
 >The caltrop canister's (mouse2) slowing effect can be reversed by a medic or by picking up health.
 
@@ -56,9 +46,7 @@ The following are in-game class tips that are displayed when spawning as a Scout
 
 >The Medic recovers from consussion grenade (f) effect twice as fast as other classes.
 
->The Scanner (5) will scan the area for players and flags.
-
->Use the Scanner menu (5) to choose which teams' players to scan for.
+>Use the Scanner menu (5) to choose from which team to scan for players.
 
 >The Scanner (5) can detect items and players through walls.
 
@@ -67,3 +55,21 @@ The following are in-game class tips that are displayed when spawning as a Scout
 >Expose enemy spies by touching them.
 
 >Disarm detpacks by standing on them.
+
+>The scout can perform a speed jump (e). This is great for initiating a bunny hop.
+
+>Drop caltrops (mouse2) to slow the enemy down.
+
+>Use concussion grenades (f) to blast enemies away from you and to slow them down.
+
+>Concussion grenade (f) blasts will penetrate walls. Use this to your advantage.
+
+>The concussion grenade (f) blast effect is stronger toward the outside of its blast radius.
+
+>Throw a concussion grenade (f) then position yourself for the perfect concussion grenade jump.
+
+>Concussion grenade (f) jumps can be chained for great distances.
+
+>The scout is an excellent attacking class due to his speed and manoeuvrability.
+
+>The scanner (5) can reveal the location of other players and the flag.
