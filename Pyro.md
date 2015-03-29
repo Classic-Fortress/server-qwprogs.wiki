@@ -22,14 +22,14 @@ Key | Command | Description
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Pyro.
 
->With its faster rate of fire, and greater accuracy, the shotgun (2) is more useful over long distances.
-
->The flame thrower (1) does not work underwater.
-
 >Use the flame thrower (1) to set your enemies on fire, causing them to lose health over time.
 
 >Use the flame thrower (1) to knock back your enemies.
 
+>The flame thrower (1) does not work underwater.
+
+>With its faster rate of fire, and greater accuracy, the shotgun (2) is more useful over long distances.
+
 >Napalm grenades (f) are useful for clearing a small room or blocking off a bottleneck.
 
->The Pyro's kevlar armor makes him immune to being burned.
+>The pyro's kevlar armor makes him immune to being burned.
