@@ -68,6 +68,7 @@
 **Guides**<br>
 [Hosting a server](Hosting-a-server)<br>
 [Reloading](Reloading-weapons)<br>
+[General tips](General-tips)<br>
 
 **Reference**<br>
 [Default bindings](Default-bindings)<br>
