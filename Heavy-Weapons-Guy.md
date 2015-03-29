@@ -26,3 +26,18 @@ Alias | Description
 `lock` | *Lock the Assault Cannon*
 `unlock` | *Unlock the Assault Cannon*
 `+lock` | *Lock the Assault Cannon while button is pressed*
+
+## Class tips
+The following are in-game class tips that are displayed when spawning as a Heavy Weapons Guy.
+
+>The assault cannon takes (1) a while to spin up, use your class special (e) to keep it spinning.
+
+>Avoid concussion grenades, they stop you from standing still, reducing your accuracy.
+
+>Stand still to increase the accuracy of your assault cannon (1).
+
+>The heavy weapons guy is too heavy to grenade jump very far.
+
+>A bunny hopping heavy weapons guy is very tough to stop with weapons.
+
+>MIRV grenades (f) are a powerful way to clear a room or block a bottleneck.
