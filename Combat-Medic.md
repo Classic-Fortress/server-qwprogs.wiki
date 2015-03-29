@@ -28,26 +28,26 @@ Alias | Description
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Medic.
 
->With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
-
->The super shotgun (2) does the most damage at close ranges.
-
 >The medic recovers from the effects of a concussion grenade (f) twice as fast as other classes.
 
 >The medic recovers from status effects twice as fast as other classes.
 
+>With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
+
+>The super shotgun (2) does the most damage at close ranges.
+
+>Use your medikit (4) on team mates to heal status effects and give them super health.
+
+>Use your medikit (4) on enemies to infect them with a deadly and contagious virus.
+
 >Use concussion grenades (f) to blast enemies away from you and to slow them down.
 
->Concussion grenade (f) blasts will penetrate walls. Use this to your advantage.
-
 >The concussion grenade (f) blast effect is stronger toward the outside of its blast radius.
+
+>Concussion grenade (f) blasts will penetrate walls. Use this to your advantage.
 
 >Throw a concussion grenade (f) then position yourself for the perfect concussion grenade jump.
 
 >Concussion jumps can be chained for great distances.
 
 >Use your healing aura (e) to slowly heal nearby team mates over time.
-
->Use your medikit (4) on team mates to heal status effects and give them super health.
-
->Use your medikit (4) on enemies to infect them with a deadly and contagious virus.
