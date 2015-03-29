@@ -56,4 +56,4 @@ The following are in-game class tips that are displayed when spawning as an Engi
 
 >Watch out for spies. A sentry gun will not shoot an enemy spy disguised as a team mate.
 
->The EMP grenade (f) will explode any nearby ammo including a demolition man's pipes.
+>The EMP grenade (f) will explode any nearby ammo including pipebombs on the ground.
