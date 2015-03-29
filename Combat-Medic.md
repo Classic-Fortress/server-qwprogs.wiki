@@ -26,7 +26,7 @@ Alias | Description
 `aura` | *Toggle aura on/off*
 
 ## Class tips
-The following are in-game class tips that are displayed when spawning as a Soldier.
+The following are in-game class tips that are displayed when spawning as a Medic.
 
 >With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
 
