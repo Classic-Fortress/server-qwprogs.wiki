@@ -22,16 +22,16 @@ Key | Command | Description
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Soldier.
 
->Use a nail grenade (f) to clear a small room or block a bottle neck.
-
->Rocket jump off surfaces for a big bunny hopping boost.
+>Use cover to take out a sentry gun with your rockets from distance.
 
 >Add a rocket jump to your grenade jump for even more distance and speed.
+
+>Rocket jump off surfaces for a big bunny hopping boost.
 
 >With its faster rate of fire, and greater accuracy, the shotgun (3) is more useful over long distances.
 
 >Use the super shotgun (2) to slow an incoming enemy and the rocket launcher to finish them off.
 
->Use cover to take out a sentry gun with your rockets from distance.
-
 >Use the super shotgun (2) at very close range to avoid splash damage.
+
+>Use a nail grenade (f) to clear a small room or block a bottle neck.
