@@ -34,3 +34,22 @@ Command | Description
 --- | ---
 `setinfo zf <fov>` | *The default zoom fov which zoomtoggle<br>zooms to (defaults to 30)*
 `setinfo zs <fov>` | *The fov increments/decrements used by<br>zoomin/zoomout (defaults to 5)*
+
+## Class tips
+The following are in-game class tips that are displayed when spawning as a Sniper.
+
+>Throw flares (f) to illuminate a dark area.
+
+>The sniper rifle (1) does more damage the longer you hold down fire (mouse1).
+
+>Use full auto mode (2) to pick off a weak enemy.
+
+>Head shots deal double damage.
+
+>Leg shots slow your enemy.
+
+>Zoom in (e) to get a better view of your enemies.
+
+>Your mouse sensitivity will automatically adjust to your zoom level.
+
+>Use the mouse wheel to adjust zoom while zoomed in.
