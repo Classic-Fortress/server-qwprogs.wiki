@@ -16,7 +16,7 @@ The following are in-game general tips that are displayed when spawning as any c
 
 >Discard (x) unneeded ammo to reduce the damage taken from EMP grenades.
 
->Call (c) your medic for health or your engineer for armor.
+>Call your medic (v) for health or your engineer for armor.
 
 >Learn your classes special (e) and class menu (5).
 
