@@ -8,7 +8,7 @@ The following are in-game general tips that are displayed when spawning as any c
 
 >Jump as a hand grenade (mouse2) explodes in your hand to perform a grenade jump.
 
->Reload your current weapon (r) and secondary weapons (reloadnext) whenever you get the chance.
+>Reload your current weapon (r) and secondary weapons (g) whenever you get the chance.
 
 >Swing your melee weapon (4) to show your team mates that you're not a spy.
 
