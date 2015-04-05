@@ -24,4 +24,4 @@ The following are in-game general tips that are displayed when spawning as any c
 
 >When your flag is about to get captured, reset your defence to stop chain captures.
 
->Drop the flag (c) to let your team mates bring it home to base if you are unfit as flag bearer.
+>Throw the flag (c) to pass it to a team mate or gain valuable meters before you're fragged.
