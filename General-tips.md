@@ -10,7 +10,7 @@ The following are in-game general tips that are displayed when spawning as any c
 
 >Reload your current weapon (r) and secondary weapons (g) whenever you get the chance.
 
->Swing your melee weapon (4) to show your team mates that you're not a spy.
+>Swing your melee weapon (4) to show your teammates that you're not a spy.
 
 >Kill the enemy demolitions man to destroy his pipe trap.
 
@@ -22,4 +22,4 @@ The following are in-game general tips that are displayed when spawning as any c
 
 >When your flag is about to get captured, reset your defence to stop chain captures.
 
->Throw the flag (c) to give it to a team mate or gain valuable meters before you're fragged.
+>Throw the flag (c) to give it to a teammate or gain valuable meters before you're fragged.
