@@ -36,7 +36,7 @@ The following are in-game class tips that are displayed when spawning as a Medic
 
 >The super shotgun (2) does the most damage at close ranges.
 
->Use your medikit (4) on team mates to heal status effects and give them super health.
+>Use your medikit (4) on teammates to heal status effects and give them super health.
 
 >Use your medikit (4) on enemies to infect them with a deadly and contagious virus.
 
@@ -50,4 +50,4 @@ The following are in-game class tips that are displayed when spawning as a Medic
 
 >Concussion jumps can be chained for great distances.
 
->Use your healing aura (e) to slowly heal nearby team mates over time.
+>Use your healing aura (e) to slowly heal nearby teammates over time.
