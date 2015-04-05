@@ -16,7 +16,7 @@ The following are in-game general tips that are displayed when spawning as any c
 
 >Discard (x) unneeded ammo to reduce the damage taken from EMP grenades.
 
->Call your medic (v) for health or your engineer for armor.
+>Call (v) your medic for health or your engineer for armour.
 
 >Learn your classes special (e) and class menu (5).
 
@@ -24,4 +24,4 @@ The following are in-game general tips that are displayed when spawning as any c
 
 >When your flag is about to get captured, reset your defence to stop chain captures.
 
->Drop the flag (c) to let your teammates bring it home to base if you are unfit as flag bearer.
+>Drop the flag (c) to let your team mates bring it home to base if you are unfit as flag bearer.
