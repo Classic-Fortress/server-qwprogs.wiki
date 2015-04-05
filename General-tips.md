@@ -20,8 +20,6 @@ The following are in-game general tips that are displayed when spawning as any c
 
 >Learn your classes special (e) and class menu (5).
 
->Throw the flag (z) to team mates or a better position.
-
 >When your flag is about to get captured, reset your defence to stop chain captures.
 
 >Throw the flag (c) to give it to a team mate or gain valuable meters before you're fragged.
