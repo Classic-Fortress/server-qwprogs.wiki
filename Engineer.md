@@ -32,7 +32,7 @@ Open action menus for your [Dispenser](Dispenser) and [Sentry Gun](Sentry-Gun) b
 ## Class tips
 The following are in-game class tips that are displayed when spawning as an Engineer.
 
->Watch out for spies. A sentry gun will not shoot an enemy spy disguised as a team mate.
+>Watch out for spies. A sentry gun will not shoot an enemy spy disguised as a teammate.
 
 >The railgun (1) is accurate on long distances. Use it on stationary objects.
 
@@ -40,7 +40,7 @@ The following are in-game class tips that are displayed when spawning as an Engi
 
 >Use the spanner (4) on your sentry guns to upgrade, repair, restock or rotate them.
 
->Use the spanner (4) on your team mates to repair their armor.
+>Use the spanner (4) on your teammates to repair their armor.
 
 >Use the spanner (4) on your dispensers to add ammo and armor.
 
