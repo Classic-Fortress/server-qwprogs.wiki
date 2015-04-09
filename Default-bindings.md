@@ -39,7 +39,7 @@ Key | Command | Description
 **g** | `reloadnext` | *Reload next eligible reloadable weapon*
 **1** | `impulse 1` | *Weapon slot 1 / primary weapon*
 **2** | `impulse 2` | *Weapon slot 2 / secondary weapon*
-**3** | `impulse 3` | *Weapon slot 3*
+**3** | `impulse 3` | *Weapon slot 3 / tertiary weapon*
 **4** | `impulse 4` | *Weapon slot 4 / melee weapon*
 **5** | `impulse 5` | *Class menu ([scout](https://github.com/Classic-Fortress/server-qwprogs/wiki/Scout), [demoman](https://github.com/Classic-Fortress/server-qwprogs/wiki/Demolitions-Man), [spy](https://github.com/Classic-Fortress/server-qwprogs/wiki/Spy) and [engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer))*
 
