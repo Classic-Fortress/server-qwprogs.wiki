@@ -46,8 +46,8 @@ Key | Command | Description
 ### Miscellaneous
 Key | Command | Description
 --- | --- | ---
-**l** | `nexttip` | *Show next class tip*
+**l (L)** | `nexttip` | *Show next class tip*
 **f5** | `screenshot` | *Take a screenshot*
 **tab** | `+showteamscores` | *Show team scores*
 **escape** | `togglemenu` | *Toggle game menu*
-**`** | `toggleconsole` | *Toggle console*
+**\`** | `toggleconsole` | *Toggle console*
