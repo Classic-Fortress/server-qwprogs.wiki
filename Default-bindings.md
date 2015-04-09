@@ -15,7 +15,7 @@ Key | Command | Description
 --- | --- | ---
 **t** | `messagemode` | *Type a message to everyone*
 **y** | `messagemode2` | *Type a message to your team*
-**c** | `saveme` | *Call for medic*
+**v** | `saveme` | *Call for medic*
 
 ### Gameplay
 Key | Command | Description
@@ -23,7 +23,7 @@ Key | Command | Description
 **,** | `changeclass` | *Change class*
 **.** | `changeteam` | *Change team*
 **x** | `discard` | *Discard unused ammo types*
-**z** | `dropitems` | *Drop flag*
+**c** | `dropflag` | *Drop flag*
 **e** | `special` | *Class special ([scout](https://github.com/Classic-Fortress/server-qwprogs/wiki/Scout), [sniper](https://github.com/Classic-Fortress/server-qwprogs/wiki/Sniper), [demoman](https://github.com/Classic-Fortress/server-qwprogs/wiki/Demolitions-Man) and [engineer](https://github.com/Classic-Fortress/server-qwprogs/wiki/Engineer))*
 
 ### Combat
@@ -36,6 +36,7 @@ Key | Command | Description
 **mwheeldown** | `weapnext` | *Equip next weapon*
 **q** | `weaplast` | *Equip last weapon*
 **r** | `reload` | *Reload equipped weapon (if possible)*
+**g** | `reloadnext` | *Reload next eligible reloadable weapon*
 **1** | `impulse 1` | *Weapon slot 1 / primary weapon*
 **2** | `impulse 2` | *Weapon slot 2 / secondary weapon*
 **3** | `impulse 3` | *Weapon slot 3*
@@ -45,6 +46,7 @@ Key | Command | Description
 ### Miscellaneous
 Key | Command | Description
 --- | --- | ---
+**l** | `nexttip` | *Show next class tip*
 **f5** | `screenshot` | *Take a screenshot*
 **tab** | `+showteamscores` | *Show team scores*
 **escape** | `togglemenu` | *Toggle game menu*
