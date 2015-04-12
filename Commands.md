@@ -50,10 +50,14 @@ Command | Description
 ``/+slot2`` | Quick fire secondary weapon.
 ``/+slot3`` | Quick fire tertiary weapon**.
 ``/+slot4`` | Quick fire melee weapon.
-``weapnext`` | Next weapon.
-``weapprev`` | Previous weapon.
-``weaplast`` | Last weapon (also used to cancel disguise/build).
-``reloadnext`` | Reload current weapon, then slot 1, 2 and 3 in order.
+``/weapnext`` | Next weapon.
+``/weapprev`` | Previous weapon.
+``/weaplast`` | Last weapon (also used to cancel disguise/build).
+``/reload`` | Reload current weapon.
+``/reloadnext`` | Reload current weapon, then slot 1, 2 and 3 in order.
+``/reload1`` | Reload weapon slot 1.
+``/reload2`` | Reload weapon slot 2.
+``/reload3`` | Reload weapon slot 3.
 ``/gren1`` | Prime + throw primary grenade (one click each).
 ``/gren2`` | Prime + throw secondary grenade (one click each).
 ``/grenswitch`` | Switch ``+gren1/+gren2`` and ``gren1/gren2`` without rebinding.
