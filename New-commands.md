@@ -33,13 +33,13 @@ Command | Description
 ``/+slot2`` | Quick fire secondary weapon.
 ``/+slot3`` | Quick fire tertiary weapon**.
 ``/+slot4`` | Quick fire melee weapon.
-``weapnext`` | Next weapon.
-``weapprev`` | Previous weapon.
-``weaplast`` | Last weapon (also used to cancel disguise/build).
-``reload1`` | Reload slot 1.
-``reload2`` | Reload slot 2.
-``reload3`` | Reload slot 3.
-``reloadnext`` | Reload current weapon, then slot 1, 2 and 3 in order.
+``/weapnext`` | Next weapon.
+``/weapprev`` | Previous weapon.
+``/weaplast`` | Last weapon (also used to cancel disguise/build).
+``/reload1`` | Reload slot 1.
+``/reload2`` | Reload slot 2.
+``/reload3`` | Reload slot 3.
+``/reloadnext`` | Reload current weapon, then slot 1, 2 and 3 in order.
 ``/gren1`` | Prime + throw primary grenade (one click each).
 ``/gren2`` | Prime + throw secondary grenade (one click each).
 ``/grenswitch`` | Switch ``+gren1/+gren2`` and ``gren1/gren2`` without rebinding.
@@ -63,35 +63,35 @@ Command | Description
 ## Demoman
 Command | Description
 --- | ---
-``+det255`` | Set detpack with 255 seconds to detonation.
+``/+det255`` | Set detpack with 255 seconds to detonation.
 
 ## Combat Medic
 Command | Description
 --- | ---
-``aura`` | Toggle aura on/off.
+``/aura`` | Toggle aura on/off.
 
 ## Heavy Weapons Guy
 Command | Description
 --- | ---
-``lock`` | Lock Assault Cannon (keep it spinning without firing).
-``unlock`` | Unlock Assault Cannon.
-``+lock`` | Lock Assault Cannon (keep it spinning without firing).
+``/lock`` | Lock Assault Cannon (keep it spinning without firing).
+``/unlock`` | Unlock Assault Cannon.
+``/+lock`` | Lock Assault Cannon (keep it spinning without firing).
 
 ## Spy
 Command | Description
 --- | ---
-``dlast`` | Use last disguise.
-``denemy`` | Change color to enemy team (if two teams in game).
-``dblue`` | Change color to blue team.
-``dred`` |  Change color to red team.
-``dyellow`` | Change color to yellow team.
-``dgreen`` | Change color to green team.
-``dscout`` | Change skin to Scout.
-``dsniper`` | Change skin to Sniper.
-``dsoldier`` | Change skin to Soldier.
-``ddemoman`` | Change skin to Demoman.
-``dmedic`` | Change skin to Medic.
-``dhwguy`` | Change skin to HWGuy.
-``dpyro`` | Change skin to Pyro.
-``dengineer`` | Change skin to Engineer.
-``dreset`` | Reset disguise.
+``/dlast`` | Use last disguise.
+``/denemy`` | Change color to enemy team (if two teams in game).
+``/dblue`` | Change color to blue team.
+``/dred`` |  Change color to red team.
+``/dyellow`` | Change color to yellow team.
+``/dgreen`` | Change color to green team.
+``/dscout`` | Change skin to Scout.
+``/dsniper`` | Change skin to Sniper.
+``/dsoldier`` | Change skin to Soldier.
+``/ddemoman`` | Change skin to Demoman.
+``/dmedic`` | Change skin to Medic.
+``/dhwguy`` | Change skin to HWGuy.
+``/dpyro`` | Change skin to Pyro.
+``/dengineer`` | Change skin to Engineer.
+``/dreset`` | Reset disguise.
