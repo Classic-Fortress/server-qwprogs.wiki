@@ -1,4 +1,4 @@
-The following are in-game general tips that are displayed when spawning as any class. The chance of a general tip being displayed is 20 percent.
+The following are in-game general tips that are displayed when spawning as any class.
 
 >Team work is the key to victory.
 
