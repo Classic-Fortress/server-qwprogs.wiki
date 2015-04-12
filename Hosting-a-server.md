@@ -41,6 +41,14 @@ You can make the server automatically update itself by putting the following in 
 
 Don't forget to change ``<user>`` to your actual user.
 
+### Rotate logs (Linux only)
+
+Log files can get quite large over time, especially on popular servers. There is a script included in the server pack that allows you to rotate your log files every day, and gzip the old logs to save space. Put the following in your crontab to enable log rotation:
+
+    15 5 * * * /home/<user>/cfortsv/rotate_logs.sh
+
+Don't forget to change ``<user>`` to your actual user.
+
 ### Frequently Asked Questions
 
 >**Q:** How do I fix this? _"Could not start mvdsv due to 32-bit glibc missing"_<br>
