@@ -62,7 +62,9 @@ Command | Description
 ``/reload2`` | Reload weapon slot 2.
 ``/reload3`` | Reload weapon slot 3.
 ``/gren1`` | Prime + throw primary grenade (one click each).
+``/+gren1``| Prime (on button press) + throw (on button release) primary grenade.
 ``/gren2`` | Prime + throw secondary grenade (one click each).
+``/+gren2``| Prime (on button press) + throw (on button release) secondary grenade.
 ``/grenswitch`` | Switch ``+gren1/+gren2`` and ``gren1/gren2`` without rebinding.
 
 \*\* Not usable by [Scout](Scout) or [Engineer](Engineer).
