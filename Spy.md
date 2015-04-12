@@ -50,8 +50,11 @@ If you want to make an alias that can be used to disguise as a specific class an
     # disguise as class, then as team
     alias <aliasname> "d<class>; wait; d<team>"
 
-### Example "Blue Sniper"
+### Examples
+    // blue sniper
     alias bsniper "dblue; wait; dsniper"
+    // enemy hwguy
+    alias ehwguy "denemy; wait; dhwguy"
 
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Spy.
