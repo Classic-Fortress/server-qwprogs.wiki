@@ -58,4 +58,4 @@ Don't forget to change ``<user>`` to your actual user.
 >* yum: ``yum install glibc.i686``
 >* zypper: ``zypper in glibc-devel-32bit``
 >
->If you don't have any package manager, try using [Google](http://www.google.com).
+>If you don't have any package manager, try using [Google](https://www.google.se/#q=32-bit+glibc).
