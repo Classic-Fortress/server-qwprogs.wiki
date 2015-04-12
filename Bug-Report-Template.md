@@ -1,4 +1,4 @@
-If you have found a bug in Classic Fortress, please use the following bug report template:
+If you have found a bug in Classic Fortress, please use the following bug report template when you [report a bug on GitHub](https://github.com/Classic-Fortress/server-qwprogs/issues):
 
 ### Template
 **Bug description**: _[detailed description of how the bug manifestates itself]_<br />
