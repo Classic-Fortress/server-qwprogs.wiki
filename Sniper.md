@@ -32,8 +32,8 @@ Alias | Description
 ## Class specific settings
 Command | Description
 --- | ---
-`setinfo zf <fov>` | *The default zoom fov which zoomtoggle<br>zooms to (defaults to 30)*
-`setinfo zs <fov>` | *The fov increments/decrements used by<br>zoomin/zoomout (defaults to 5)*
+`cf_zoomfov <fov>` | *The default zoom fov which zoomtoggle<br>zooms to (defaults to 30)*
+`cf_zoomsteps <fov>` | *The fov increments/decrements used by<br>zoomin/zoomout (defaults to 5)*
 
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Sniper.
