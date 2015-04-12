@@ -4,6 +4,7 @@ Command | Description
 ``/inv`` | Show inventory.
 ``/showtf`` | Show server rules.
 ``/classhelp`` | Show binds/commands for current class.
+``/legalclasses`` | Show what classes are currently allowed.
 ``/changeteam`` | Bring up menu for changing team.
 ``/cf_autoid`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
 ``/cf_grentimers`` | Grenade timers (0 = off, 1 = on, 2 = disable timer sound).
