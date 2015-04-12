@@ -45,9 +45,9 @@ Alias | Description
 ## Creating your own disguise aliases
 If you want to make an alias that can be used to disguise as a specific class and color, use the following alias template:
 
-    # disguise as team, then as class
+    // disguise as team, then as class
     alias <aliasname> "d<team>; wait; d<class>"
-    # disguise as class, then as team
+    // disguise as class, then as team
     alias <aliasname> "d<class>; wait; d<team>"
 
 ### Examples
