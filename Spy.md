@@ -43,7 +43,7 @@ Alias | Description
 `dengineer` | *Disguise as [Engineer](Engineer)*
 
 ## Creating your own disguise aliases
-If you want to make an alias that can be used to disguise as a specific class and color, use the following alias template:
+The disguise sequences are queued when you issue them. This allows for flexible disguise aliases. Use the following alias template:
 
     // disguise as team, then as class
     alias <aliasname> "d<team>; wait; d<class>"
