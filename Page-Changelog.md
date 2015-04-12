@@ -10,6 +10,8 @@
 * Grenade timers (disable with /cf\_grentimers 0 = no timers, 2 = no timer sound).
 * Grenade slot switching (/grenswitch).
 * Prime/throw grenades with one button (/gren1 and /gren2).
+* All teams now have their own class skins (allows for easier customization).
+* All weapons now have their own weapon models (allows for easier customization).
 * Weapon slots (1-4) where 1 is always primary and 4 is always melee.
 * Quick attack aliases (+slot1-4).
 * Next/previous weapon (/weapprev and /weapnext).
@@ -18,8 +20,10 @@
 * Reload all weapon slots using /reloadnext (one at a time).
 * Drop hand grenade to ground if primed when dying.
 * Drop grenades in backpack.
-* Don't pick up unusable ammo from discarded backpacks (note: this only applies to /discarded backpacks).
+* When no ammo left to discard, bring up dropammo menu.
+* Don't pick up unusable ammo from discarded backpacks (note: this only applies to discarded backpacks).
 * Don't telefrag teammates when spawning.
+* Flag carrier now has flag on back.
 * Don't pick up flag through walls.
 * Dropping flag now possible on all maps using /dropflag.
 * Class configs are now executed from /fortress/classes/ subdirectory.
@@ -28,6 +32,7 @@
 * Class player count (and class restrictions) in class selection menu.
 * Changing teams is now allowed.
 * Free team/class switch during first 10 seconds after spawning.
+* Change team with /teamblue, /teamred, /teamyellow, /teamgreen.
 * Responsive menus and status bar thanks to rewritten menu/sbar code.
 * Clip ammo in status bar ticks up during reload.
 * Kill streak and personal cap count in status bar.
@@ -35,8 +40,10 @@
 * Option to spawn with full ammo and armor.
 * Option to use faithful (TF 2.8) gameplay or default (Classic Fortress) gameplay.
 * Map specific configurations (/fortress/cfg/maps/<mapname>.cfg).
+* Show class tips when spawning (turn off with cf_classtips 0).
 * Updated class help (bindings, aliases and settings) reachable with /classhelp.
 * Show server settings and mod version with /showtf.
+* Show legal classes with /legalclasses.
 * Major code cleanup and rewrites.
 
 ## Scout
@@ -52,6 +59,8 @@
 * Use the special button as a zoom button.
 * Use mouse wheel to adjust zoom while zoomed in.
 * Sniper Rifle now needs to be reloaded between shots.
+* Reload percentage is shown in status bar.
+* Sniper Rifle power is shown in status bar.
 
 ## Demolitions Man
 * New detpack menu containing 5, 20, 50 and 255 second detpacks.
@@ -104,3 +113,4 @@
 * Changed class special to detonate dispenser.
 * Engineers can now only dismantle own buildings and rotate own Sentry Gun.
 * Railgun no longer penetrates targets.
+* No longer possible to build on top of entities like elevators.
