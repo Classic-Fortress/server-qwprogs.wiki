@@ -84,35 +84,36 @@ Command | Description
 ## Demoman
 Command | Description
 --- | ---
-``detpipe`` | Detonate pipebombs.
-``+det255`` | Set detpack with 255 seconds to detonation.
+``/detpipe`` | Detonate pipebombs.
+``/+det255`` | Set detpack with 255 seconds to detonation.
 
 ## Combat Medic
 Command | Description
 --- | ---
-``aura`` | Toggle aura on/off.
+``/aura`` | Toggle aura on/off.
 
 ## Heavy Weapons Guy
 Command | Description
 --- | ---
-``locktoggle`` | Toggle lock of Assault Cannon (keep it spinning without firing).
-``+lock`` | Lock Assault Cannon (keep it spinning without firing).
+``/lock`` | Lock Assault Cannon (keep it spinning without firing).
+``/unlock`` | Unlock Assault Cannon.
+``/+lock`` | Lock Assault Cannon (keep it spinning without firing).
 
 ## Spy
 Command | Description
 --- | ---
-``dlast`` | Use last disguise.
-``denemy`` | Change color to enemy team (if two teams in game).
-``dblue`` | Change color to blue team.
-``dred`` |  Change color to red team.
-``dyellow`` | Change color to yellow team.
-``dgreen`` | Change color to green team.
-``dscout`` | Change skin to Scout.
-``dsniper`` | Change skin to Sniper.
-``dsoldier`` | Change skin to Soldier.
-``ddemoman`` | Change skin to Demoman.
-``dmedic`` | Change skin to Medic.
-``dhwguy`` | Change skin to HWGuy.
-``dpyro`` | Change skin to Pyro.
-``dengineer`` | Change skin to Engineer.
-``dreset`` | Reset disguise.
+``/dlast`` | Use last disguise.
+``/denemy`` | Change color to enemy team (if two teams in game).
+``/dblue`` | Change color to blue team.
+``/dred`` |  Change color to red team.
+``/dyellow`` | Change color to yellow team.
+``/dgreen`` | Change color to green team.
+``/dscout`` | Change skin to Scout.
+``/dsniper`` | Change skin to Sniper.
+``/dsoldier`` | Change skin to Soldier.
+``/ddemoman`` | Change skin to Demoman.
+``/dmedic`` | Change skin to Medic.
+``/dhwguy`` | Change skin to HWGuy.
+``/dpyro`` | Change skin to Pyro.
+``/dengineer`` | Change skin to Engineer.
+``/dreset`` | Reset disguise.
