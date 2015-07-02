@@ -17,13 +17,13 @@
 [Detpack](Detpack)<br>
 [Flamethrower](Flamethrower)<br>
 [Grenade Launcher](Grenade-Launcher)<br>
-[Incendiary Cannon](Incendiary Cannon)<br>
+[Incendiary Cannon](Incendiary-Cannon)<br>
 [Knife](Knife)<br>
 [Medikit](Medikit)<br>
 [Nailgun](Nailgun)<br>
 [Pipebomb Launcher](Pipebomb-Launcher)<br>
 [Railgun](Railgun)<br>
-[Rocket Launcher](Rocket Launcher)<br>
+[Rocket Launcher](Rocket-Launcher)<br>
 [Shotgun](Shotgun)<br>
 [Sniper Rifle](Sniper-Rifle)<br>
 [Sniper Rifle on Full Auto](Sniper-Rifle-on-Full-Auto)<br>
