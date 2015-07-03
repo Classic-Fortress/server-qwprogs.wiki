@@ -35,6 +35,8 @@ Command | Description
 `cf_zoomfov <fov>` | *The default zoom fov which zoomtoggle<br>zooms to (defaults to 30)*
 `cf_zoomsteps <fov>` | *The fov increments/decrements used by<br>zoomin/zoomout (defaults to 5)*
 
+The default zoom fov is applied on map change. As soon as you alter your zoom during a game, the default zoom fov will be replaced with a temporary zoom fov setting for the duration of the map.
+
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Sniper.
 
