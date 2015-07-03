@@ -64,7 +64,7 @@ Command | Description
 ``/zoomin`` | Zoom in (while in zoom mode).
 ``/zoomout`` | Zoom out (while in zoom mode).
 ``/cf_zoomfov <fov>`` | Default fov to zoom in to.
-``/cf_zoomsteps <fov>`` | Zoom in/out with <fov> increments.
+``/cf_zoomsteps <fov>`` | Zoom in/out with \<fov\> increments.
 
 ## Demoman
 Command | Description
