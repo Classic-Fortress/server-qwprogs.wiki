@@ -9,8 +9,8 @@ Command | Description
 ``/cf_autoid`` | Auto ID (0 = off, 1 = on, 2 = team only, 3 = enemies only).
 ``/cf_grentimers`` | Grenade timers (0 = off, 1 = on, 2 = disable timer sound).
 ``/cf_classtips`` | Display class tips when spawning (0 = off, 1 = on).
-``/cf_classconfigs`` | Execute _class/<class>.cfg_ on class change (0 = off, 1 = on).
-``/cf_mapconfigs`` | Execute _maps/<map>.cfg_ on map change (0 = off, 1 = on).
+``/cf_classconfigs`` | Execute _class/\<class\>.cfg_ on class change (0 = off, 1 = on).
+``/cf_mapconfigs`` | Execute _maps/\<map\>.cfg_ on map change (0 = off, 1 = on).
 
 ## Gameplay
 Command | Description
