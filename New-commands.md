@@ -10,7 +10,7 @@ Command | Description
 ``/cf_grentimers`` | Grenade timers (0 = off, 1 = on, 2 = disable timer sound).
 ``/cf_classtips`` | Display class tips when spawning (0 = off, 1 = on).
 ``/cf_classconfigs`` | Execute ```_class/<class>.cfg``` on class change (0 = off, 1 = on).
-``/cf_mapconfigs`` | Execute _maps/\<map\>.cfg_ on map change (0 = off, 1 = on).
+``/cf_mapconfigs`` | Execute ```maps/<map>.cfg``` on map change (0 = off, 1 = on).
 
 ## Gameplay
 Command | Description
@@ -48,7 +48,7 @@ Command | Description
 ``/reloadnext`` | Reload current weapon, then slot 1, 2 and 3 in order.
 ``/gren1`` | Prime + throw primary grenade (one click each).
 ``/gren2`` | Prime + throw secondary grenade (one click each).
-``/grenswitch`` | Switch _+gren1/+gren2_ and _gren1/gren2_ without rebinding.
+``/grenswitch`` | Switch ```+gren1/+gren2``` and ```gren1/gren2``` without rebinding.
 
 \*\* Not usable by [Scout](Scout) or [Engineer](Engineer).
 
