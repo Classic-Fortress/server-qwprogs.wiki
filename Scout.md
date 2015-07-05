@@ -36,7 +36,7 @@ The Scout can also expose enemy spies by touching them.
 ## Class tips
 The following are in-game class tips that are displayed when spawning as a Scout.
 
->The scout is an excellent attacking class due to his speed and manoeuvrability.>
+> The scout is an excellent attacking class due to his speed and manoeuvrability.
 
 >Expose enemy spies by touching them.
 
